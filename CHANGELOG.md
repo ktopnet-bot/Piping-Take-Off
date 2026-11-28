@@ -1,5 +1,10 @@
 # Journal des modifications
 
+## 3.9
+- Nouveau : Swage nipple concentrique / excentrique (catégorie Réduction) : grand et petit diamètre, schedule par extrémité (ex. SCH STD × SCH 80), longueur A du tableau fabricant (estimée au-delà de 2\"), poids, peinture, 2 joints (0 si extrémités filetées).
+- Scanner : lecture de « SWAGE (CONC), SCH STD X SCH 80, BEXPE ».
+- Scanner : les lignes « Désignation non reconnue » peuvent être ajoutées à la main (« Ajouter comme… » : catégorie au choix) et un bouton Masquer / Afficher les lignes non reconnues est ajouté.
+
 ## 3.8
 - Piquages (sockolet, weldolet, threadolet) : le grand diamètre (ligne) et le petit diamètre (piquage) sont affichés et modifiables (scanner, fiche, édition) ; poids, soudures et pouces sont calculés sur le petit diamètre.
 - Scanner : lecture du diamètre dans la désignation quand la colonne ND est illisible (« … | 2x3/4\" », « … | 2 », « … 3/4 ») ; le diamètre de la ligne n'est plus appliqué par erreur.
