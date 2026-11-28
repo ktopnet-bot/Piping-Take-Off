@@ -1,5 +1,15 @@
 # Journal des modifications
 
+## 3.8
+- Piquages (sockolet, weldolet, threadolet) : le grand diamètre (ligne) et le petit diamètre (piquage) sont affichés et modifiables (scanner, fiche, édition) ; poids, soudures et pouces sont calculés sur le petit diamètre.
+- Scanner : lecture du diamètre dans la désignation quand la colonne ND est illisible (« … | 2x3/4\" », « … | 2 », « … 3/4 ») ; le diamètre de la ligne n'est plus appliqué par erreur.
+- La désignation et l'export CSV indiquent « grand × petit » (ex. Sockolet 2\" × 3/4\" 3000#).
+
+## 3.7
+- Scanner : la boulonnerie (tiges filetées + écrous, vannes bridées) est masquée ; bouton « Afficher la boulonnerie » pour la voir et la modifier en cas de besoin. Elle reste comptée automatiquement avec les brides.
+- Nouveau raccord forgé « Fond fileté (NPT) » : le bouchon CAP 3000# NPT n'est plus approché par un fond soudé ; 0 joint à souder.
+- Vannes forgées classe 800 (robinet API 602, A105, SW ou NPT) : classe 800 disponible pour les vannes, poids indicatif estimé, 2 joints si SW. Le scanner lit « 800# » ou « API 602 » (même si l'OCR lit « 8002 »).
+
 ## 3.6
 - Supprimé : les deux limites réglables (poids max d'un spool, tube max). Le contrôle de tube > 12 m reste fixe.
 - Scanner : les lignes « tige filetée + écrous » sont toujours masquées (la boulonnerie reste comptée automatiquement avec les brides).
