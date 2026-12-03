@@ -1,5 +1,10 @@
 # Journal des modifications
 
+## 6.3
+- Nouvel onglet « Consommables » : métal d'apport (baguettes TIG et électrodes enrobées) et argon (torche + purge), par matériau et par ISO.
+- Calcul du métal déposé par joint (chanfrein en V ou soudure d'angle pour forgés SW, oléts, brides SO), rendements, nuance de fil selon le matériau (ER70S-2/E7018, ER308L, ER316L…), nombre de bouteilles.
+- Paramètres modifiables et enregistrés par projet.
+
 ## 6.2
 - Nouvel onglet « Peinture » : couches réglables (1ère, 2e, 3e… : désignation, DFT en µm, extrait sec en volume), perte %, taille de bidon.
 - Litres par couche (théoriques et avec perte), total du projet, nombre de bidons et détail par ISO ou par spool, à partir des surfaces déjà calculées (règles « sans peinture » respectées).
