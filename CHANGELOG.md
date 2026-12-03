@@ -1,5 +1,8 @@
 # Journal des modifications
 
+## 6.4
+- Onglet Consommables : tableau de contenance des bouteilles d'argon (B50 = 10 m³, B40 = 8 m³, B20 = 4 m³, B50 300 bar = 15 m³) avec bouton « Utiliser » pour choisir la bouteille du calcul.
+
 ## 6.3
 - Nouvel onglet « Consommables » : métal d'apport (baguettes TIG et électrodes enrobées) et argon (torche + purge), par matériau et par ISO.
 - Calcul du métal déposé par joint (chanfrein en V ou soudure d'angle pour forgés SW, oléts, brides SO), rendements, nuance de fil selon le matériau (ER70S-2/E7018, ER308L, ER316L…), nombre de bouteilles.
