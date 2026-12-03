@@ -1,5 +1,84 @@
 # Journal des modifications
 
+## 6.2
+- Nouvel onglet « Peinture » : couches réglables (1ère, 2e, 3e… : désignation, DFT en µm, extrait sec en volume), perte %, taille de bidon.
+- Litres par couche (théoriques et avec perte), total du projet, nombre de bidons et détail par ISO ou par spool, à partir des surfaces déjà calculées (règles « sans peinture » respectées).
+- Réglages enregistrés par projet.
+
+## 6.1
+- Clapet wafer cl.300 et 600 : face à face et poids du catalogue Crane (2" à 24"), au lieu d'un mélange 150/900 (valeurs marquées « estimé » ; Ø corps estimé).
+
+## 6.0
+- Clapet wafer à double battant : données Pipedata classe 150 de 1"1/2 à 14" (poids 2 / 3 / 7 / 8 / 18 / 32 / 53 / 98 / 100 kg, face à face, Ø corps).
+- Classes 300 et 600 estimées par interpolation entre les classes 150 et 900 (marquées « estimé »).
+- Schéma redessiné dans le style « sketch » Pipedata (vue amont avec charnière et battants, coupe avec corps encoché et siège conique).
+
+## 5.9
+- Nouveau type de vanne : clapet wafer à double battant (API 594), avec poids, face à face et Ø de corps Pipedata à 4", 8" et 12" en cl.900 et 1500 (6 points), autres tailles interpolées, autres classes estimées.
+- Schéma : vue vers l'amont + coupe, cotes L, Ø intérieur et Ø extérieur. Reconnu aussi par le scanner (WAFER / DUAL PLATE + CHECK).
+
+## 5.8
+- Robinet à soupape (globe) bridé cl.900 (4", 8", 10") et cl.1500 (4", 8", 12") : poids Pipedata ; autres tailles interpolées (estimées). Remplace l'estimation web.
+- Vanne à boisseau bridée cl.900 (6", 12") et cl.1500 (6", 12") : poids Pipedata ; autres tailles recalées sur ces points.
+- Correction : les poids spécifiques à l'opercule (cl.900, 1500, 600 > 12") ne s'appliquaient plus par erreur au boisseau, au papillon ni au bouchon.
+- Face à face RTJ globe/boisseau cl.900 et 1500 vérifiés conformes aux captures.
+
+## 5.7
+- Robinet-vanne forgé SW de 1/2" à 2" (cl.800 et cl.1500) : poids et cotes Pipedata (L, H, Ø volant) intégrés (10 points). La cl.1500 de 2" et moins utilise ces valeurs ; le schéma forgé s'affiche pour la cl.1500 avec extrémités SW.
+- Poids des autres vannes forgées 800# recalés sur ces points.
+
+## 5.6
+- Vanne à opercule cl.600 de 14" à 24" : poids estimés d'après tables web (piping-world.com, ×0,89), interpolés entre 14", 16" et 24".
+- Recherche web sans résultat exploitable pour : clapets cl.900+, globe cl.1500/2500, boisseau cl.900+ (valeurs actuelles conservées).
+
+## 5.5
+- Poids estimés complétés à partir de tables web (piping-world.com) : vanne à opercule cl.1500 (2" à 12") et robinet à soupape (globe) cl.900 (2" à 12"). Valeurs recalées sur l'écart constaté avec Pipedata (×0,88 / ×0,90) et toujours signalées « estimées ». À l'ancienne estimation, la cl.1500 était surévaluée d'environ 50 %.
+
+## 5.4
+- Vanne à opercule à brides cl.900 : poids Pipedata (SLB) à 1", 2", 4", 6" et 12" (38 / 95 / 192 / 378 / 1550 kg) ; autres tailles interpolées entre ces points (signalées « estimées »). Face à face RTJ vérifiés conformes.
+
+## 5.3
+- Papillon à oreilles 12" cl.600 à volant : cotes et poids Pipedata (264 kg, L 140, H 357, Ø 552).
+
+## 5.2
+- Papillon à oreilles : 16 points Pipedata intégrés (cl.150 de 2" à 12", cl.300 de 3" à 12", cl.600 à 3", 4" et 6") : poids, face à face (L), levier, H et Ø réels aux tailles relevées.
+- Poids aux tailles non relevées : interpolation logarithmique entre les points connus de la même classe, signalée « estimée ».
+- Commande par volant (2" cl.150, 6" cl.600) : dessin avec réducteur et volant vu de face, cotes Pipedata.
+
+## 5.1
+- Onglet Information : sous « Ajouter à la liste », détail des tubes et accessoires de la liste (désignation, ISO · spool, longueur ou quantité, poids), totaux tubes / accessoires, bouton ✕ par ligne et bouton « Vider » (avec confirmation).
+
+## 5.0
+- Vannes papillon (wafer et à oreilles) : disposition Pipedata (vue de face avec corps à oreilles et trous de boulons, levier, vue de côté).
+- Cotes réelles relevées dans Pipedata pour le papillon à oreilles cl.300 à 3", 6" et 12" (levier, H, Ø) ; face à face API 609 (BF_FF) ; poids Pipedata à 3", 6" et 12" (11,36 / 28,18 / 130,90 kg).
+
+## 4.9
+- Coudes : biseaux de soudure à 37,5° (avec talon) aux deux extrémités, comme dans Pipedata.
+- Vannes papillon (wafer et à oreilles) : nouveau schéma, élévation en demi-coupe (corps, disque, tige, bague, levier ou réducteur) + vue de bout (cercle de boulons pour les oreilles). Seule la cote L est réelle.
+- Tés et coudes forgés : déjà en coupe ASME B16.11, inchangés.
+
+## 4.8
+- L'onglet « Assemblage » s'appelle maintenant « Liste » (c'est la liste de calcul où arrivent les pièces ajoutées).
+- Onglet Information : sous le bouton « Ajouter à la liste », un résumé en direct (nombre de pièces, kg, m²) et un bouton « Voir la liste ».
+
+## 4.7
+- Vannes à boisseau sphérique (BW et à brides) : schéma comme Pipedata, vue de bout + vue de côté extérieure, levier (petites tailles) ou réducteur + volant (à partir de 3"), non à l'échelle ; cotes L et H réelles (H en lettre quand la hauteur n'est pas connue).
+
+## 4.5
+- Vannes forgées 800# (opercule, soupape, clapet) : schéma de principe en demi-vue extérieure + demi-coupe hachurée (non à l'échelle). Les cotes L, H et Ø du volant ne sont affichées en chiffres qu'aux tailles relevées dans Pipedata (opercule 1/2" fileté, 1" SW, 2" fileté ; soupape 1" SW ; clapet 1" SW) ; sinon seules les lettres L, H, Ø sont indiquées.
+
+## 4.4
+- Vannes à brides (opercule, soupape, clapet à battant) : nouveaux schémas de principe en demi-vue extérieure + demi-coupe hachurée (corps, chapeau, étrier, tige, volant, coin, clapet), dessin non à l'échelle comme dans Pipedata ; les cotes affichées restent les vraies valeurs.
+
+## 4.3
+- Vannes à opercule et à soupape : retour au dessin précédent (le dessin en demi-coupe de la 4.2 était mal proportionné).
+
+## 4.1
+- Schémas Pipedata plus fidèles : réductions (concentriques et excentriques) et tés redessinés en demi-vue extérieure + demi-coupe hachurée, avec biseaux de soudure à 37,5°, traits de biseau et congé du té.
+
+## 4.0
+- Onglet Information : schémas redessinés dans le style « croquis Pipedata » (fond blanc, traits noirs fins, coupes hachurées, cotes à flèches, texte léger) pour les vannes, brides, coudes, tés, réductions, fonds et raccords forgés. Les dimensions restent inchangées.
+
 ## 3.9
 - Nouveau : Swage nipple concentrique / excentrique (catégorie Réduction) : grand et petit diamètre, schedule par extrémité (ex. SCH STD × SCH 80), longueur A du tableau fabricant (estimée au-delà de 2\"), poids, peinture, 2 joints (0 si extrémités filetées).
 - Scanner : lecture de « SWAGE (CONC), SCH STD X SCH 80, BEXPE ».
