@@ -1,5 +1,9 @@
 # Journal des modifications
 
+## 7.6
+- Peinture et Consommables : filtre à sélection multiple (cases à cocher) : un ou plusieurs cahiers d'ISO, ou certaines pages seulement ; case de l'ISO = toutes ses pages ; boutons Tout / Aucun ; résumé « n / N ISO sélectionnés ». Filtre commun aux deux onglets.
+- Consommables : le filtre est placé en haut de l'onglet.
+
 ## 7.5
 - Peinture et Consommables : filtre par cahier d'isométriques (ISO puis page P1, P2…), à la place du filtre ISO simple.
 - Détail par ISO affiché par défaut dans l'ordre du scan (ordre d'entrée des isométriques) ; option « Cahier » pour trier par ISO puis page.
