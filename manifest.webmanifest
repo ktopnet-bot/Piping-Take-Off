@@ -1,6 +1,6 @@
 {
-  "name": "Spool",
-  "short_name": "Spool",
+  "name": "Métré Tuyauterie",
+  "short_name": "Métré",
   "description": "Création des spools d'un isométrique : pièces, tubes coupés, joints à souder, pouces et poids.",
   "lang": "fr",
   "start_url": "./index.html",

@@ -1,5 +1,15 @@
 # Journal des modifications
 
+## 7.0
+- Titre et sous-titre traduits en anglais (« Piping Take-Off », « Spool creation · Joints · inches · weight ») ; le titre de l'onglet du navigateur suit la langue.
+- Traductions manquantes ajoutées : « Peinture » (cartes par ISO), « + Pièce », « Poids à poser », message des lignes d'exemple.
+
+## 6.9
+- Boutons Importer, Excel, Ouvrir Excel, CSV et JSON dans l'en-tête, visibles sur tous les onglets (sur très petit écran : sous le titre).
+
+## 6.8
+- Nouveau titre de l'application : « Métré Tuyauterie » (en-tête, onglet du navigateur, installation PWA).
+
 ## 6.7
 - Bouton « Annuler » dans la barre du projet, disponible sur tous les onglets (avant : uniquement Soudure SW/FW).
 - L'annulation couvre maintenant toutes les modifications du projet (lignes de la liste, spools, peinture, consommables, paramètres, soudures). 30 niveaux ; les saisies rapides successives comptent pour une seule action.
