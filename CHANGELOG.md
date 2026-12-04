@@ -1,5 +1,9 @@
 # Journal des modifications
 
+## 7.7
+- Sélecteur global « Ordre des ISO » sous le projet : Ordre du scan (ordre d'entrée des isométriques) ou Cahier (ISO puis page), appliqué à tous les onglets : Créer spools, Liste, Rapport, Soudure SW/FW, Peinture, Consommables. Choix mémorisé.
+- Peinture/Consommables : le réglage local « Ordre du détail » est remplacé par ce réglage global.
+
 ## 7.6
 - Peinture et Consommables : filtre à sélection multiple (cases à cocher) : un ou plusieurs cahiers d'ISO, ou certaines pages seulement ; case de l'ISO = toutes ses pages ; boutons Tout / Aucun ; résumé « n / N ISO sélectionnés ». Filtre commun aux deux onglets.
 - Consommables : le filtre est placé en haut de l'onglet.
