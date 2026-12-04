@@ -1,5 +1,9 @@
 # Journal des modifications
 
+## 7.5
+- Peinture et Consommables : filtre par cahier d'isométriques (ISO puis page P1, P2…), à la place du filtre ISO simple.
+- Détail par ISO affiché par défaut dans l'ordre du scan (ordre d'entrée des isométriques) ; option « Cahier » pour trier par ISO puis page.
+
 ## 7.4
 - Onglets Peinture et Consommables : filtre par ISO (surface, litres, bidons, baguettes, électrodes et argon d'un seul isométrique ou de tous).
 
