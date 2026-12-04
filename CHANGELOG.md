@@ -1,5 +1,17 @@
 # Journal des modifications
 
+## 6.7
+- Bouton « Annuler » dans la barre du projet, disponible sur tous les onglets (avant : uniquement Soudure SW/FW).
+- L'annulation couvre maintenant toutes les modifications du projet (lignes de la liste, spools, peinture, consommables, paramètres, soudures). 30 niveaux ; les saisies rapides successives comptent pour une seule action.
+- Aide : mention du bouton Annuler.
+
+## 6.6
+- Aide corrigée : l'onglet « Assemblage » n'existe pas (c'est « Liste ») ; retrait des passages sur les repères de soudure placés sur le dessin et le mode déplacement, absents de l'écran de scan (seuls le cartouche et le tableau de matériel sont lus). Ajout de la mention de l'onglet Scanner (archives).
+
+## 6.5
+- Aide (FR/EN) mise à jour : nouvelles sections « Peinture » et « Consommables de soudage », section « Valeurs de référence et limites », numérotation revue.
+- Revue du code : paramètres vides ou négatifs des onglets Peinture et Consommables remplacés par les valeurs par défaut (plus de résultats nuls), perte de peinture bornée à 0–90 %.
+
 ## 6.4
 - Onglet Consommables : tableau de contenance des bouteilles d'argon (B50 = 10 m³, B40 = 8 m³, B20 = 4 m³, B50 300 bar = 15 m³) avec bouton « Utiliser » pour choisir la bouteille du calcul.
 
