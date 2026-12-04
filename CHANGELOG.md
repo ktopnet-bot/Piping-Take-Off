@@ -1,5 +1,9 @@
 # Journal des modifications
 
+## 7.2
+- Scanner (archives) : liste des isométriques triée par défaut dans l'ordre du cahier (ISO en tri naturel L-1, L-2, L-10, puis page), avec en-tête par ISO et nombre de pages.
+- Numéro d'ordre de scan sur chaque page archivée ; choix de l'ordre d'affichage : cahier, ordre du scan, dernières modifiées.
+
 ## 7.1
 - En-tête : correction du chevauchement entre le titre et les boutons Importer/Excel/CSV/JSON sur iPhone et petits écrans (mise en page en grille, titre plus petit sous 430 px, boutons sous le titre sous 350 px).
 
