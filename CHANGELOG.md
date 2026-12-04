@@ -1,5 +1,8 @@
 # Journal des modifications
 
+## 7.1
+- En-tête : correction du chevauchement entre le titre et les boutons Importer/Excel/CSV/JSON sur iPhone et petits écrans (mise en page en grille, titre plus petit sous 430 px, boutons sous le titre sous 350 px).
+
 ## 7.0
 - Titre et sous-titre traduits en anglais (« Piping Take-Off », « Spool creation · Joints · inches · weight ») ; le titre de l'onglet du navigateur suit la langue.
 - Traductions manquantes ajoutées : « Peinture » (cartes par ISO), « + Pièce », « Poids à poser », message des lignes d'exemple.
