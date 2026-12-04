@@ -1,5 +1,8 @@
 # Journal des modifications
 
+## 7.4
+- Onglets Peinture et Consommables : filtre par ISO (surface, litres, bidons, baguettes, électrodes et argon d'un seul isométrique ou de tous).
+
 ## 7.3
 - En-tête : sous-titre remplacé par une description professionnelle (« Préfabrication et métré de tuyauterie industrielle », traduit en anglais) ; plus de chevauchement avec les boutons Importer/Excel/CSV/JSON.
 
