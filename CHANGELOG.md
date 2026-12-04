@@ -1,5 +1,8 @@
 # Journal des modifications
 
+## 7.3
+- En-tête : sous-titre remplacé par une description professionnelle (« Préfabrication et métré de tuyauterie industrielle », traduit en anglais) ; plus de chevauchement avec les boutons Importer/Excel/CSV/JSON.
+
 ## 7.2
 - Scanner (archives) : liste des isométriques triée par défaut dans l'ordre du cahier (ISO en tri naturel L-1, L-2, L-10, puis page), avec en-tête par ISO et nombre de pages.
 - Numéro d'ordre de scan sur chaque page archivée ; choix de l'ordre d'affichage : cahier, ordre du scan, dernières modifiées.
