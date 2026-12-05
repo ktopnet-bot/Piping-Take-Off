@@ -1,5 +1,11 @@
 # Journal des modifications
 
+## 9.3
+- Onglet « Matériaux » : Peinture et Consommables regroupés (deux sous-vues). 7 onglets au lieu de 8.
+- Colonne « Source du poids » (Catalogue, Estimé, Calcul, Saisi, Imposé) en dernière colonne du CSV et du détail Excel.
+- Bloc « Contrôle de la liste » sous les totaux : erreurs (doublon, quantité, longueur ou poids nul), alertes (vanne forgée 800 > 2", papillon en classe 800), infos (poids estimé, ligne sans ISO).
+- Aide FR/EN mise à jour.
+
 ## 9.1
 - Regroupement des onglets de soudure : un seul onglet « Soudure » avec trois sous-vues (Totaux, Atelier SW, Chantier FW). 8 onglets au lieu de 10. Aide mise à jour.
 
