@@ -1,5 +1,49 @@
 # Journal des modifications
 
+## 9.1
+- Regroupement des onglets de soudure : un seul onglet « Soudure » avec trois sous-vues (Totaux, Atelier SW, Chantier FW). 8 onglets au lieu de 10. Aide mise à jour.
+
+## 9.0
+- Nettoyage : suppression du code mort des marqueurs de scan (déplacement, ajout, renumérotation, zoom) qui n'était plus relié à aucun bouton. Aucun changement visible ; sélecteur d'ordre des ISO et annulation vérifiés.
+
+## 8.9
+- Clapet wafer Pipedata classe 900 : 10" réel (204 kg, L 241, Ø 435) au lieu de l'estimation. Données classe 2500 (2", 3", 10") enregistrées, la classe 2500 n'est pas encore proposée dans la liste des classes de vannes.
+
+## 8.8
+- Papillon en classe 800 : avertissement dans la fiche (n'existe pas en forgé API 602 ni dans Pipedata).
+
+## 8.7
+- Vanne à boisseau sphérique forgée classe 800 (SW/NPT) : poids du catalogue Allied Industrial Products, 1/2 à 2" (0,7 ; 1,0 ; 1,9 ; 2,5 ; 3,3 ; 4,7 kg). Au-delà de 2" : avertissement et extrapolation.
+
+## 8.6
+- Clapet forgé SW (Pipedata, horizontal) : poids et cotes réels en classe 800 (½, ¾, 1, 1½, 2") et classe 1500 (½ à 2"), pour clapet à battant et à piston. 1¼" interpolé (estimé).
+
+## 8.5
+- Robinet à soupape forgé SW (Pipedata) : poids et cotes réels en classe 800 (½, ¾, 1, 1½, 2") et en classe 1500 (½ à 2", dont 1¼"). 1¼" en classe 800 interpolé (estimé). Classe 1500 SW reconnue aussi pour le robinet à soupape.
+
+## 8.4
+- Swage nipple : ajout de la colonne XXS / SCH 160 du catalogue J.B. Smith / Anvil p.137 (1¼ à 8") ; SCH 40 = STD et SCH 80 = XS reconnus. Longueurs et poids STD/XS vérifiés, inchangés.
+
+## 8.3
+- Vannes forgées classe 800 : le 2½" et le 3" n'existent pas (limite 2", API 602) ; suppression de leurs poids estimés et avertissement dans la fiche si une taille > 2" est choisie.
+
+## 8.2
+- Robinet-vanne forgé cl.800 SW : poids réel Pipedata du 1¼" (5,9 kg au lieu de 4,8 estimé) et cotes réelles du schéma. Les autres tailles (½ à 2") étaient déjà conformes.
+
+## 8.1
+- Clapet wafer Pipedata : classe 1500 réelle de 2 à 14" et classe 900 réelle à 3, 4, 6, 8 et 12" (poids, face à face, Ø corps). Autres tailles interpolées (estimé).
+
+## 8.0
+- Clapet wafer Pipedata classe 600 : poids, face à face et Ø corps réels de Pipedata (1,5 à 14"). Au-delà de 14" : estimation Crane recalée (estimé).
+
+## 7.9
+- Clapet wafer Pipedata classe 300 : poids, face à face et Ø corps réels de Pipedata (1,5 à 12"), en remplacement de l'estimation Crane. Au-delà de 12" : estimation Crane recalée sur Pipedata (estimé). Classes 900 et 1500 en 4" confirmées.
+
+## 7.8
+- Papillon wafer (double excentration) : poids et face à face du catalogue DHV, classes 150 (2 à 48"), 300 (2 à 24") et 600 (3 à 12"). Tailles intermédiaires interpolées (estimé) ; classes 900 et plus : estimation inchangée.
+- Nouveau type « Clapet wafer lug à double battant (catalogue ARS) » : face à face, DØ et poids pour les classes 150, 300, 600, 900 et 1500 (2 à 16", 14" max en 900/1500). Le scanner le reconnaît (mot LUG + CHECK/CLAPET).
+- Aide : sources DHV et ARS.
+
 ## 7.7
 - Sélecteur global « Ordre des ISO » sous le projet : Ordre du scan (ordre d'entrée des isométriques) ou Cahier (ISO puis page), appliqué à tous les onglets : Créer spools, Liste, Rapport, Soudure SW/FW, Peinture, Consommables. Choix mémorisé.
 - Peinture/Consommables : le réglage local « Ordre du détail » est remplacé par ce réglage global.
