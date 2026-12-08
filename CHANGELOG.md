@@ -1,5 +1,13 @@
 # Journal des modifications
 
+## 9.4
+- Soudure : nouvelle sous-vue « WPS / PQR » (registre des descriptifs et qualifications de soudage).
+- Saisie : procédé, métal de base (P-No, nuance), métal d'apport, position, préchauffage, passes (courant, tension, vitesse).
+- Calcul de l'apport de chaleur par passe et du domaine qualifié du PQR (ASME IX, indicatif : épaisseur, diamètre, positions).
+- Lien WPS vers PQR et bloc « Couverture du projet » (combinaisons diamètre / schedule couvertes).
+- Bouton « Ajouter l'exemple » (WPS 03/RB 004 et PQR 03/RB 004, duplex A790).
+- Sauvegarde avec le projet, export JSON et feuille « WPS-PQR » dans le fichier Excel. Aide FR/EN mise à jour.
+
 ## 9.3
 - Onglet « Matériaux » : Peinture et Consommables regroupés (deux sous-vues). 7 onglets au lieu de 8.
 - Colonne « Source du poids » (Catalogue, Estimé, Calcul, Saisi, Imposé) en dernière colonne du CSV et du détail Excel.
