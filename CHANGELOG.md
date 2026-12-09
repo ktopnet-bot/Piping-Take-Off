@@ -1,5 +1,12 @@
 # Journal des modifications
 
+## 9.5
+- WPS / PQR : impression PDF (par fiche, ou tout le registre) au format formulaire, générée sans bibliothèque, hors ligne.
+- Croquis du joint : chanfrein préparé et joint soudé avec passes numérotées, cotes d'angle, d'écartement, de talon et d'épaisseur. Joints en V, en X, bord droit et soudure d'angle (T).
+- Nouveaux champs : société, intitulé, spéc. client, conception du joint, angle, écartement, talon, épaisseur de métal déposé, traitement thermique (durée), gaz de traînard, technique (cordon, oscillation, multi-passes, électrodes, gougeage, mode).
+- PDF : en-tête, identification, métal de base et d'apport, position, préchauffage, tableau électrique avec énergie, technique, remarques, domaine qualifié, cases de signature. Fiches de plusieurs pages gérées.
+- L'exemple 03/RB 004 reprend les données du croquis. Aide FR/EN mise à jour.
+
 ## 9.4
 - Soudure : nouvelle sous-vue « WPS / PQR » (registre des descriptifs et qualifications de soudage).
 - Saisie : procédé, métal de base (P-No, nuance), métal d'apport, position, préchauffage, passes (courant, tension, vitesse).
