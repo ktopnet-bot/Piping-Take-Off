@@ -1,5 +1,24 @@
 # Journal des modifications
 
+## 9.9
+- WPS / PQR : le bouton « Ajouter l'exemple 03/RB 004 (duplex) » est supprimé ; seul le modèle acier carbone reste proposé. Les fiches déjà créées sont conservées.
+
+## 9.8
+- PDF WPS / PQR : nouveau modèle moderne qui remplace l'ancienne mise en page de formulaire.
+- Bandeau d'en-tête coloré avec logo, type de document et numéro ; cartes d'identification ; chiffres clés (épaisseur, diamètre, positions, apport de chaleur).
+- Croquis du joint sur panneau (préparation et joint soudé), blocs à lignes alternées, tableau des passes avec apport de chaleur en évidence, technique, méthode, signatures, pied de page avec pagination.
+
+## 9.7
+- WPS / PQR : bouton « Ajouter notre modèle (acier carbone) » qui crée WPS-001 et PQR-001 : ASTM A106 Gr. B (P-No 1), GTAW (ER70S-2, passe de fond) + SMAW (E7018), 6G montant, chanfrein 37,5°, écartement 2,5 mm, talon 1,5 mm, 4 passes avec apport de chaleur calculé.
+- Valeurs indicatives, marquées « MODEL » dans les remarques : à remplacer par les résultats réels de la qualification.
+- En-tête WPS : le nom du projet est repris si le champ projet est vide.
+
+## 9.6
+- PDF WPS / PQR remis en page comme les documents d'origine : en-tête avec logo et société, titre, bloc d'identification, croquis (Diameter, Thickness, Weld pass number), métal de base / position, métal d'apport / gaz, tableau des passes à en-têtes groupés (Filler metal, Current), technique, préchauffage / traitement thermique, méthode, signatures. Libellés en anglais comme les formulaires.
+- En-tête spécifique de la WPS (projet, DOC N°, Rév., date, feuille).
+- Nouveaux champs : projet, fabricant du métal d'apport, source de chauffage, maintien du préchauffage ; WPS associée dans le PQR.
+- Exemple 03/RB 004 complété avec les textes d'origine ; le bouton met à jour les fiches d'exemple déjà créées.
+
 ## 9.5
 - WPS / PQR : impression PDF (par fiche, ou tout le registre) au format formulaire, générée sans bibliothèque, hors ligne.
 - Croquis du joint : chanfrein préparé et joint soudé avec passes numérotées, cotes d'angle, d'écartement, de talon et d'épaisseur. Joints en V, en X, bord droit et soudure d'angle (T).
