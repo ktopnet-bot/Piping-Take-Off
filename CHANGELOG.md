@@ -1,5 +1,10 @@
 # Journal des modifications
 
+## 10.3
+- WPS / PQR automatiques : choix des passes de remplissage et de finition pour les épaisseurs > 10 mm, étroites (cordon filiforme) ou larges (cordon balayé).
+- Passes larges : moins de passes, vitesses réduites sur le remplissage et la finition, technique renseignée (passe de fond et passe chaude filiformes, remplissage et finition balayés, largeur max. 3 × Ø d'âme), apport de chaleur recalculé.
+- Le choix est sauvegardé avec le projet ; les fiches automatiques non modifiées sont régénérées dès qu'on change le choix.
+
 ## 10.2
 - Consommables : l'inox (304L, 316L, 321, 347) et le duplex (2205, 2507) comptent maintenant le poids d'électrodes enrobées (E308L-16, E316L-16, E347-16, E2209-17, E2594-16) pour le remplissage, la passe de fond restant en TIG, comme dans les WPS générées. Nickel, cuivre, titane et aluminium restent tout en TIG.
 - Aide et note de calcul mises à jour (FR/EN).
