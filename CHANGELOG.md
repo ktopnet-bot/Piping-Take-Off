@@ -1,5 +1,10 @@
 # Journal des modifications
 
+## 10.0
+- WPS / PQR : génération automatique depuis la liste de matériel. Le bloc « Besoins du projet » détecte les matériaux (16 familles : acier carbone, A333, P11, P22, inox 304L/316L/321/347, duplex, super duplex, Inconel 625, Monel, cupronickel, cuivre, titane, aluminium), les plages d'épaisseur et de diamètre, les soudures bout à bout et SW.
+- Le bouton « Générer les WPS / PQR depuis la liste » crée par matériau la WPS et les PQR couvrant toute la plage d'épaisseur (ASME IX, second PQR sur coupon mince si nécessaire), avec métal d'apport, préchauffage, traitement thermique selon l'épaisseur, passes GTAW / SMAW et apport de chaleur.
+- Fiches automatiques remplacées à la régénération tant qu'elles ne sont pas modifiées ; celles modifiées à la main sont conservées. Valeurs indicatives, à remplacer par les résultats réels des essais.
+
 ## 9.9
 - WPS / PQR : le bouton « Ajouter l'exemple 03/RB 004 (duplex) » est supprimé ; seul le modèle acier carbone reste proposé. Les fiches déjà créées sont conservées.
 
