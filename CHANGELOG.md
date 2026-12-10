@@ -1,5 +1,10 @@
 # Journal des modifications
 
+## 10.4
+- Croquis du joint soudé (PDF WPS / PQR) : les passes sont dessinées par couches, comme sur les WPS d'origine. Passe de fond, passe chaude, remplissage, puis finition faite de plusieurs cordons côte à côte pour les fortes épaisseurs (cordons étroits) ou d'un ou deux cordons balayés larges, avec numérotation des cordons.
+- Largeur maximale du balayage ramenée à 2 × diamètre d'âme de l'électrode (comme sur la WPS 04/AR299).
+- WPS automatiques : ajout de la mention « Number of beads : n selon l'épaisseur (variation max. ±25 % des passes enregistrées au PQR) ».
+
 ## 10.3
 - WPS / PQR automatiques : choix des passes de remplissage et de finition pour les épaisseurs > 10 mm, étroites (cordon filiforme) ou larges (cordon balayé).
 - Passes larges : moins de passes, vitesses réduites sur le remplissage et la finition, technique renseignée (passe de fond et passe chaude filiformes, remplissage et finition balayés, largeur max. 3 × Ø d'âme), apport de chaleur recalculé.
