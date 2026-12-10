@@ -1,5 +1,10 @@
 # Journal des modifications
 
+## 10.1
+- WPS / PQR : le bouton « Ajouter notre modèle (acier carbone) » est supprimé, la génération automatique depuis la liste de matériel le remplace.
+- PDF : chaque WPS et chaque PQR tient sur une seule page (la mise en page se resserre automatiquement en 4 niveaux si la fiche est longue).
+- Chiffres clés et légendes du croquis ajustés pour rester lisibles en mode compact.
+
 ## 10.0
 - WPS / PQR : génération automatique depuis la liste de matériel. Le bloc « Besoins du projet » détecte les matériaux (16 familles : acier carbone, A333, P11, P22, inox 304L/316L/321/347, duplex, super duplex, Inconel 625, Monel, cupronickel, cuivre, titane, aluminium), les plages d'épaisseur et de diamètre, les soudures bout à bout et SW.
 - Le bouton « Générer les WPS / PQR depuis la liste » crée par matériau la WPS et les PQR couvrant toute la plage d'épaisseur (ASME IX, second PQR sur coupon mince si nécessaire), avec métal d'apport, préchauffage, traitement thermique selon l'épaisseur, passes GTAW / SMAW et apport de chaleur.
