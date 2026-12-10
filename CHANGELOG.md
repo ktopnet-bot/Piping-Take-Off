@@ -1,5 +1,9 @@
 # Journal des modifications
 
+## 10.2
+- Consommables : l'inox (304L, 316L, 321, 347) et le duplex (2205, 2507) comptent maintenant le poids d'électrodes enrobées (E308L-16, E316L-16, E347-16, E2209-17, E2594-16) pour le remplissage, la passe de fond restant en TIG, comme dans les WPS générées. Nickel, cuivre, titane et aluminium restent tout en TIG.
+- Aide et note de calcul mises à jour (FR/EN).
+
 ## 10.1
 - WPS / PQR : le bouton « Ajouter notre modèle (acier carbone) » est supprimé, la génération automatique depuis la liste de matériel le remplace.
 - PDF : chaque WPS et chaque PQR tient sur une seule page (la mise en page se resserre automatiquement en 4 niveaux si la fiche est longue).
