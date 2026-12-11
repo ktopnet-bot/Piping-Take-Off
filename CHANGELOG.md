@@ -1,5 +1,69 @@
 # Journal des modifications
 
+## 11.6
+Poids des raccords forgés alignés sur le catalogue ROKE « Forged fittings 2024 » (ASME B16.11) :
+- Coudes SW 90° et 45° (3000, 6000, 9000), tés SW, coudes filetés 90° et 45° (2000, 3000, 6000) : poids du catalogue pour chaque taille listée ; le modèle de calcul reste utilisé pour les tailles ou classes absentes du catalogue.
+- Weldolets (STD, XS, SCH 160 / XXS, jusqu'à 24"), sockolets et threadolets 3000# et 6000# : poids du catalogue.
+- Les valeurs du catalogue qui paraissent erronées ou illisibles ne sont pas utilisées : té SW 1/2" 3000# (0,18 kg, plus léger que le coude), té SW 2" 6000# (3,76 kg, identique au coude), coudes filetés 45° 3000# en 1 1/2" et 2".
+- Attention : pour le coude SW 1/2" le catalogue ROKE (0,23 kg en 3000#, 0,43 kg en 6000#) est plus lourd que Pipedata (0,15 et 0,22 kg, appliqués en v11.5). C'est maintenant le catalogue ROKE qui est utilisé, pour garder une seule source cohérente sur toutes les tailles.
+
+## 11.5
+- Coudes forgés SW 1/2" (ASME B16.11-2016) : poids alignés sur Pipedata (90° : 0,15 kg en 3000#, 0,22 kg en 6000# ; 45° : 0,13 kg en 3000#, 0,20 kg en 6000#). Avant : 0,201 / 0,114 / 0,148 kg pour 90° 6000#, 45° 3000#, 45° 6000#. Les autres tailles restent calculées par le modèle (écart possible, à calibrer avec d'autres relevés).
+
+## 11.4
+Contrôle de la liste : nouvelles alertes.
+- Quantité négative (erreur) distinguée de quantité nulle ou vide.
+- Quantité non entière pour une pièce autre qu'un tube (les joints sont comptés par pièce entière).
+- Schedule inexistant dans la taille (le calcul utilise STD).
+- Réduction dont le second diamètre est absent ou identique au premier.
+
+## 11.3
+- Tube dont le schedule n'existe pas dans la taille : le poids est maintenant calculé avec le schedule STD et un avertissement l'indique (comme pour les raccords). Avant, le tube était compté à 0 kg.
+- Contenu d'eau (épreuve hydraulique) : brides (sauf pleines) et vannes (à brides et BW) comptent maintenant le volume de leur passage, sur leur longueur. Forgés SW et oléts restent négligés.
+- Consommables : argon à la torche = temps d'arc ÷ facteur de marche (60 %) + pré/post-gaz (20 s par joint) ; débit titane distinct (20 L/min). Nouveaux paramètres modifiables. Demi-angle de chanfrein de 30° (au lieu de 37,5°) pour duplex, super duplex, titane et aluminium, comme dans leurs WPS.
+
+## 11.2
+- Soudeurs (WPQ) : impression PDF d'une fiche de qualification par soudeur (bouton sur chaque fiche, ou « PDF : tous les soudeurs »). Fiche d'une page : en-tête, identité et coupon d'essai, domaine qualifié (diamètre, épaisseur déposée, positions), date de validité, résultats d'essais, tableau de continuité des 6 mois (QW-322) et cases de signature.
+
+## 11.1
+- WPS / PQR : nouveau champ « Essai de résilience (Charpy) », affiché sur la fiche et dans le PDF (bloc gaz et PWHT).
+- Acier carbone basse température (A333 Gr. 6) : la génération automatique remplit l'essai Charpy à −46 °C (critères B31.3 Tableau 323.3.5, à confirmer avec la spécification du projet) et propose la baguette TIG ER80S-Ni1 (SFA 5.28) au lieu de ER70S-2, limitée en température. Le numéro A-No de ce métal d'apport est marqué « à confirmer ». Les consommables suivent la même baguette.
+
+## 11.0
+- Nouvelle sous-vue Soudure › Soudeurs (WPQ) : registre des qualifications de soudeurs (nom, poinçon, procédé, WPS, coupon d'essai : diamètre, épaisseur déposée, couches, position, P-No, F-No, classe d'apport, support envers, résultats).
+- Domaine qualifié calculé (ASME IX, indicatif) : diamètre (< 25 mm : du diamètre soudé à illimité ; 25 à < 73 mm : ≥ 25 mm ; ≥ 73 mm : ≥ 73 mm), épaisseur déposée maximale (2 T, illimitée à partir de 19 mm avec 3 couches ou plus, à vérifier QW-452.1), positions (1G, 2G, 5G, 6G).
+- Validité : 6 mois après le dernier soudage avec le procédé (QW-322), alerte « expirée » ou « expire dans N jours ».
+- Sauvegardé avec le projet, exporté en JSON et dans la feuille Excel « Soudeurs-WPQ ». Aide mise à jour.
+
+## 10.9
+- WPS liée à plusieurs PQR : avertissement ⚠ quand la réunion des plages d'épaisseur comporte un trou (ex. PQR 2 mm et PQR 20 mm : 4 – 4,76 mm non qualifié). Avant, la WPS affichait seulement « 1,6 – 40 mm ».
+
+## 10.8
+- Té égal 2" STD : 1,88 kg ramené à 1,30 kg (valeur précédente incohérente avec les tés voisins et la géométrie du tube ; à confirmer avec le catalogue du fabricant).
+- Coudes 45° grand rayon : poids = moitié du coude 90° (8", 10", 16" étaient environ 10 % trop lourds).
+
+## 10.7
+Consommables de soudage (revue de l'ingénieur soudure) :
+- Purge argon paramétrable : longueur purgée par joint (1 m) et nombre de renouvellements (5) dans « Paramètres ».
+- La purge n'est plus comptée sur les soudures d'angle (forgés SW, brides) et l'est maintenant pour P11 et P22 (argon de protection envers prévu dans les WPS).
+- Oléts calculés en pénétration complète (chanfrein) au lieu d'une soudure d'angle.
+- Bride SO : deux cordons d'angle (extérieur et intérieur).
+
+## 10.6
+- WPS / PQR automatiques : nombre de passes réaliste pour les fortes épaisseurs, calculé à partir de la section du chanfrein (25 mm : environ 20 passes en cordons étroits, 9 en cordons larges, au lieu de 9 et 5). Les passes identiques sont regroupées sur une ligne avec une colonne « Qté » (ex. passes 3–17), ce qui garde la fiche sur une page. Le croquis dessine le nombre total de cordons.
+- Apport de chaleur : contrôle automatique des limites duplex (0,5–2,5 kJ/mm) et super duplex (0,5–1,5 kJ/mm) avec les valeurs minimales et maximales de V et A ; avertissement ⚠ si hors limite (sans rendement d'arc, à confirmer avec la spécification du projet).
+- Consommables : les pièces « Sans ISO » sont maintenant séparées par matériau (Sans ISO · Acier carbone, Sans ISO · Inox 316…).
+
+## 10.5
+Corrections issues de la revue croisée (programmation, tuyauterie, soudure) :
+- Poids des coudes et des tés : la masse volumique du matériau était ignorée (un coude 5" STD en aluminium pesait comme en acier : 0,65 kg au lieu de 0,22 kg). Corrigé ; inox +1 à 2 %.
+- Consommables : le métal déposé tient compte de la masse volumique du matériau (titane, aluminium, nickel, cuivre).
+- WPS / PQR : le diamètre n'est pas une variable essentielle d'une procédure (il l'est pour les soudeurs). Un PQR qualifie maintenant tous les diamètres, comme sur votre WPS (« Pipe Dia Range : All ») ; la règle « Ø ≥ 25 mm » est supprimée.
+- Saisie des plages de courant, tension et vitesse : « 90-120 », « 90, 120 » et « 10 - 13 » sont reconnus (avant, « 90-120 » donnait 90 et un apport de chaleur trop faible).
+- WPS / PQR automatiques : le traitement thermique après soudage est décidé sur l'épaisseur maximale de la WPS, pour que le PQR et la WPS soient cohérents.
+- Croquis : cordons larges dessinés à 11 mm au lieu de 13 mm.
+- Fichier REVUE-v10.5.md : constats et améliorations proposées non appliquées.
+
 ## 10.4
 - Croquis du joint soudé (PDF WPS / PQR) : les passes sont dessinées par couches, comme sur les WPS d'origine. Passe de fond, passe chaude, remplissage, puis finition faite de plusieurs cordons côte à côte pour les fortes épaisseurs (cordons étroits) ou d'un ou deux cordons balayés larges, avec numérotation des cordons.
 - Largeur maximale du balayage ramenée à 2 × diamètre d'âme de l'électrode (comme sur la WPS 04/AR299).
