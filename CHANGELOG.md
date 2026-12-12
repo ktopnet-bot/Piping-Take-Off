@@ -1,5 +1,10 @@
 # Journal des modifications
 
+## 13.4
+- Correction : le numéro de version affiché dans l'en-tête de l'application était resté à « v12.2 » depuis la 12.2 ; il est maintenant à jour (v13.4). Pensez à le mettre à jour à chaque version.
+- Le numéro de version des exports (JSON, Excel, PDF), resté à « 1.2 », est aussi aligné (13.4).
+
+
 ## 13.3
 - Main d'œuvre : tous les taux horaires par défaut remis à 0 (chef d'équipe, tuyauteur, aide tuyauteur, soudeur, aide soudeur, superviseur, QC, autres) ; seules les heures s'affichent tant que les taux ne sont pas saisis. Les projets existants gardent leurs valeurs saisies.
 
