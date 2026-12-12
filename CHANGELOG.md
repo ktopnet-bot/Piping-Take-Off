@@ -1,5 +1,34 @@
 # Journal des modifications
 
+## 13.0
+- Taux horaires par défaut pour les nouveaux projets (en dinars par heure et par personne) : chef d'équipe 15, tuyauteur 12, soudeur 20, aides (tuyauteur et soudeur) 5, peintre 8. Les projets existants gardent leurs valeurs ; chaque taux se modifie selon la compétence.
+
+
+## 12.9
+- Main d'œuvre par équipe : 1 chef d'équipe, 1 tuyauteur + 1 aide (préparation des joints, coupe, montage, pose, contrôle), 1 soudeur + 1 aide (temps d'arc). Taux horaire par rôle (chef, tuyauteur, aide tuyauteur, soudeur, aide soudeur, peintre) ; un rôle vide prend le taux de base. Le tableau donne heures, hommes-heures (aides comprises), taux d'équipe et coût par poste. Le chef est compté sur la durée de l'équipe (le plus long des deux binômes, travail simultané). Peinture : taux de l'onglet Peinture s'il existe, sinon taux peintre.
+- Le soudage est maintenant séparé en temps d'arc (soudeur + aide) et préparation des joints (tuyauteur + aide).
+
+
+## 12.8
+- Nouvel onglet Matériaux › Main d'œuvre : récapitulatif des heures et du coût par poste : soudage (onglet Consommables), coupe et chanfreinage (0,08 h/po soudé bout à bout), montage des spools en atelier (6 h/t), pose chantier (10 h/t), contrôle radiographique (10 % des joints × 0,5 h/po), peinture (onglet Peinture). Total en heures, h/po, h/t et coût (taux général ; les taux propres du soudage et de la peinture, s'ils sont saisis, priment pour ces deux postes).
+- Toutes les productivités sont des hypothèses à remplacer par les ratios réels. Non inclus : échafaudage, grutage, essais hydrauliques, traitement thermique, réparations, encadrement.
+- Les paramètres sont enregistrés avec le projet.
+
+
+## 12.7
+- Main d'œuvre de peinture (onglet Peinture) : heures = surface × (préparation 0,2 h/m² + application 0,1 h/m² par couche) ; coût = heures × taux horaire (0 = non chiffré, monnaie modifiable). Hypothèses à ajuster.
+
+
+## 12.6
+- Main d'œuvre de soudage (onglet Matériaux, consommables) : heures = temps d'arc TIG (dépôt ÷ vitesse ÷ facteur de marche) + temps d'arc électrode (dépôt ÷ 1 kg/h ÷ 40 %) + préparation (0,5 h par joint + 0,1 h par pouce : ajustage, meulage, nettoyage). Affichées en carte (h, h/po, détail), par matériau et par ISO ; coût = heures × taux horaire (champ « Taux horaire », 0 = non chiffré ; monnaie modifiable, DT par défaut).
+- Toutes les valeurs de productivité sont des hypothèses à ajuster ; hors pose, échafaudage, contrôles et réparations.
+- Correction : les nouveaux paramètres absents d'anciennes données enregistrées reprennent leur valeur par défaut au lieu d'afficher « undefined ».
+
+
+## 12.5
+- Positions en soudure d'angle (ASME IX, QW-461.5 / 461.6) ajoutées aux PQR et à la qualification des soudeurs : 1F → F ; 2F et 2FR → F, H ; 3F → F, H, V ; 4F → F, H, OH ; 5F → toutes. Reconnues dans le champ « Position » (aperçu, WPQ, PDF). Les positions de couverture viennent de QW-461.9, dont la page n'a pas été fournie : à vérifier.
+
+
 ## 12.4
 - Argon (TIG) : valeurs par défaut revues, le calcul était trop gonflé. Dépôt TIG 0,4 → 0,6 kg/h d'arc, débit 12 → 10 L/min, facteur de marche 60 → 70 %. Exemple : 1 joint de 24 po acier carbone, torche 0,66 → environ 0,28 m³ (recoupé avec une vitesse d'avance de ~100 mm/min). Les valeurs restent modifiables dans les paramètres ; elles sont des hypothèses à ajuster selon votre chantier.
 - Épaisseurs vérifiées contre ASME B16.25-2022, tableau 3.3-1 (127 valeurs de 1/2 à 24 po) : 116 identiques, 11 manquantes ajoutées : SCH 30 pour 2½, 3 et 4 po (4,78 mm) et SCH 140 pour 8 à 24 po.
