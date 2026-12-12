@@ -1,5 +1,45 @@
 # Journal des modifications
 
+## 12.4
+- Argon (TIG) : valeurs par défaut revues, le calcul était trop gonflé. Dépôt TIG 0,4 → 0,6 kg/h d'arc, débit 12 → 10 L/min, facteur de marche 60 → 70 %. Exemple : 1 joint de 24 po acier carbone, torche 0,66 → environ 0,28 m³ (recoupé avec une vitesse d'avance de ~100 mm/min). Les valeurs restent modifiables dans les paramètres ; elles sont des hypothèses à ajuster selon votre chantier.
+- Épaisseurs vérifiées contre ASME B16.25-2022, tableau 3.3-1 (127 valeurs de 1/2 à 24 po) : 116 identiques, 11 manquantes ajoutées : SCH 30 pour 2½, 3 et 4 po (4,78 mm) et SCH 140 pour 8 à 24 po.
+
+
+## 12.3
+- A-No : ER80S-Ni1 = 10 (mention « à confirmer » retirée) ; super duplex ER2594 = 8 « à confirmer » (teneur Mo à vérifier).
+- P22 : texte PWHT complété (obligatoire quelle que soit l'épaisseur ; 675–760 °C, 1 h / 25 mm, min. 2 h, refroidissement ≤ 55 °C/h au-dessus de 650 °C), marqué « à confirmer » (source non identifiée).
+- PQR : coupon > 150 mm → plage maxi 1,33 T (au lieu de 200 mm) ; 38–150 mm avec ≥ 3 passes → 200 mm inchangé.
+- Non fait : chanfrein composé B16.25 (37,5° puis 10°) dans les consommables, faute de source vérifiable.
+
+
+## 12.2
+- Brides SO / SW classe 900 : poids du catalogue Atlas Steels pour toutes les tailles (la colonne était tronquée sur la première capture) ; au-delà de 3", la bride SW reste « hors B16.5 » (alerte de la liste). Relecture confirmée des poids WN et pleines des classes 900 et 1500.
+
+## 12.1
+Poids des brides : catalogue Atlas Steels « Carbon & stainless steel flanges » (ASME B16.5, classes 150 à 1500, poids approximatifs du catalogue) :
+- Brides à collerette (WN), à emboîtement glissant et à souder (SO / SW, même colonne du catalogue) et pleines (BL) : valeurs du catalogue pour chaque taille de 1/2" à 24". Les autres types (filetée, collet battu) gardent leur facteur sur la WN.
+- Écart notable avec les anciennes valeurs indicatives : la WN des classes 900 et 1500 baisse d'environ 20 à 30 % en 10" et plus (ex. 10" cl. 900 : 150 kg devenu 119 kg, contrôlé par un calcul de volume ≈ 100 à 120 kg) ; la WN en classe 150 baisse de 5 à 10 % de 4" à 10".
+- Les facteurs de taille appliqués à la bride pleine (v11.8) sont remplacés par les poids du catalogue ; l'info « poids de bride pleine estimé » disparaît.
+- SW au-delà de 3" (2 1/2" en 1500) : pas de poids au catalogue, l'ancien facteur sur la WN est conservé avec l'alerte « hors B16.5 ».
+- Les valeurs du catalogue sont lues sur une capture d'écran de téléphone : contrôler quelques lignes avec le catalogue d'origine. Classe 2500 non reprise.
+
+## 12.0
+Corrections d'après ASME B16.5-2025, tableau 8 (classe 150, SI) :
+- Bride SW : alerte au-delà de 3" (« Socket Welding NPS 1/2 to 3 only »). Vérifié pour la classe 150 ; les autres classes ne sont pas vérifiées.
+- Longueur des brides WN classe 150 (contenu d'eau, surface, isolation) : valeurs du tableau (longueur Y + ressaut de 2 mm). Écart de 1 à 13 mm, surtout du 16" au 24" où l'ancienne valeur était trop grande (par ex. 24" : 168 mm devenu 153 mm).
+- Non modifié : les épaisseurs de bride de l'application (longueur des goujons) sont celles d'éditions plus anciennes ; l'édition 2025 donne des épaisseurs minimales plus faibles (1/2" : 9,7 mm contre 11,2 mm). À aligner si votre projet applique l'édition 2025.
+
+## 11.9
+- Contrôle de l'apport de chaleur duplex : en plus de l'énergie d'arc (limites comparées comme avant), la fiche affiche l'apport avec rendement de procédé (TIG 0,6 ; électrode enrobée 0,8, source TWI). Exemple : 2,4 – 3,6 kJ/mm d'énergie d'arc = 1,44 – 2,16 kJ/mm avec rendement. La convention à retenir (avec ou sans rendement) dépend de la spécification du projet.
+
+## 11.8
+- Bride pleine (BL) : le poids n'est plus fixé à 0,9 × bride à collerette. Facteur selon la taille : 0,9 jusqu'à 3", 1,05 en 4", 1,08 en 6", 1,15 en 8", 1,27 en 10", 1,35 à partir de 12" (une bride pleine plus grande est plus lourde qu'une WN, sans alésage). Facteurs tirés des tableaux publiés par Wermac (classes 150 et 300), valeurs approchées ; au-delà de 12", valeur estimée.
+- Contrôle de la liste : info « poids de bride pleine estimé au-delà de 3" » ; bride SW au-delà de 3" (info) et de 4" (alerte) : les sources divergent sur la taille maximale, à vérifier avec le fabricant. Aucun blocage.
+
+## 11.7
+- Coudes grand rayon 1/2" et 3/4" : le rayon est celui du 1" (38 mm, ASME B16.9) au lieu de 19 et 28,6 mm. Longueur développée, surface, contenu d'eau et isolation doublés en 1/2" (+33 % en 3/4"). Le poids ne change pas (valeur de catalogue). Valeur 38 mm vérifiée sur les tableaux publiés par Wermac.
+- Vérification (sans changement) : longueurs de réductions (H) et cotes C des tés égaux et réduits conformes aux tableaux B16.9 publiés.
+
 ## 11.6
 Poids des raccords forgés alignés sur le catalogue ROKE « Forged fittings 2024 » (ASME B16.11) :
 - Coudes SW 90° et 45° (3000, 6000, 9000), tés SW, coudes filetés 90° et 45° (2000, 3000, 6000) : poids du catalogue pour chaque taille listée ; le modèle de calcul reste utilisé pour les tailles ou classes absentes du catalogue.
