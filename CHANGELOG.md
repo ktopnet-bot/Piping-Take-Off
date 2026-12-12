@@ -1,5 +1,18 @@
 # Journal des modifications
 
+## 13.3
+- Main d'œuvre : tous les taux horaires par défaut remis à 0 (chef d'équipe, tuyauteur, aide tuyauteur, soudeur, aide soudeur, superviseur, QC, autres) ; seules les heures s'affichent tant que les taux ne sont pas saisis. Les projets existants gardent leurs valeurs saisies.
+
+
+## 13.2
+- Main d'œuvre : quatre coûts d'encadrement ajoutés : chef d'équipe (1 pour 3 équipes par défaut, modifiable), superviseur, QC et autres (forfait). Chaque poste = personnes × taux horaire × durée du projet (heures de travail par jour × jours estimés). Nouveau tableau « Encadrement et autres coûts » et total général (équipes + encadrement + autres). Taux par défaut : chef 15 ; superviseur et QC à saisir (0).
+
+
+## 13.1
+- Main d'œuvre : chef d'équipe et peintre supprimés du récapitulatif (le chef supervise plusieurs équipes, le peintre est indépendant ; la peinture reste chiffrée dans l'onglet Peinture).
+- Nombre d'équipes au choix (1 à 10, 3 par défaut ; équipe = tuyauteur + aide + soudeur + aide), heures de travail par jour (8) et délai souhaité (jours). Le tableau affiche équipes, personnes sur le chantier, durée estimée (heures du binôme le plus chargé ÷ équipes ÷ heures/jour) et, si un délai est saisi, le nombre d'équipes nécessaires. Le coût ne dépend pas du nombre d'équipes.
+
+
 ## 13.0
 - Taux horaires par défaut pour les nouveaux projets (en dinars par heure et par personne) : chef d'équipe 15, tuyauteur 12, soudeur 20, aides (tuyauteur et soudeur) 5, peintre 8. Les projets existants gardent leurs valeurs ; chaque taux se modifie selon la compétence.
 
