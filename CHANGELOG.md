@@ -1,5 +1,16 @@
 # Journal des modifications
 
+## 13.5
+Corrections issues d'une double relecture (ingénieur tuyauterie et ingénieur développeur) :
+- Saisies : les espaces et séparateurs de milliers sont acceptés (« 1 500 » ou « 1.500,50 » donnent 1500 et 1500,5 au lieu de 1) ; les valeurs négatives sont refusées (retour à la valeur par défaut) ; radiographie plafonnée à 100 % ; heures par jour entre 0,5 et 24 ; équipes entre 1 et 50 ; nombres de personnes arrondis à l'entier.
+- Chef d'équipe, superviseur et QC prennent maintenant le taux de base quand leur taux est vide.
+- Pièces libres : plus de temps de préparation sans soudure.
+- Alerte quand le binôme soudeur est inactif plus de la moitié du temps (soudage très inférieur à la préparation/montage/pose).
+- Accessibilité : résultats annoncés (aria-live) ; l'écoute en double du choix des équipes est supprimée.
+- Numéro de version de l'en-tête et des exports : 13.5.
+- Non modifié (décision à prendre) : facteur de marche TIG (70 %), facteurs de position/chantier, épaisseur et matériau hors soudage, pose par classe de diamètre, radiographie par équipe dédiée, réparations, durée par phases.
+
+
 ## 13.4
 - Correction : le numéro de version affiché dans l'en-tête de l'application était resté à « v12.2 » depuis la 12.2 ; il est maintenant à jour (v13.4). Pensez à le mettre à jour à chaque version.
 - Le numéro de version des exports (JSON, Excel, PDF), resté à « 1.2 », est aussi aligné (13.4).
