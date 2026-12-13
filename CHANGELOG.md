@@ -1,5 +1,18 @@
 # Journal des modifications
 
+## 13.7
+Onglet Information et notes de sources, mis à jour (FR et EN) :
+- Ajout du « Poids total (métal + contenu + isolation) » dans le résultat d'une pièce (il n'apparaissait que séparément).
+- Pied de page des sources : brides (catalogue Atlas Steels, classes 150 à 1500 ; longueurs B16.5-2025 en classe 150), raccords forgés et piquages (catalogue ROKE), épaisseurs recoupées avec B16.25-2022, rayon des coudes grand rayon, et renvoi à l'aide (§ 8 bis) pour la main d'œuvre, les consommables et l'argon (hypothèses modifiables).
+- Notes des raccords forgés et des brides corrigées : elles citaient encore Pipedata (exemple 0,15 kg) alors que les poids viennent du catalogue ROKE lorsque la taille et la classe y figurent.
+
+
+## 13.6
+- Aide (FR et EN) : nouvelle section « 8 bis. Main d'œuvre et coût » qui décrit la méthode de calcul (quantités issues de la liste de matériel × productivités, binômes, hommes-heures, coût, durée par nombre d'équipes, limites).
+- Onglet Main d'œuvre › Productivités : les réglages de soudage (dépôt et facteur de marche TIG et électrode, préparation par joint et par pouce) sont maintenant modifiables au même endroit que la coupe, le montage, la pose et la radiographie. Bouton « Valeurs par défaut » pour revenir à la méthode de départ (les taux horaires ne sont pas touchés).
+- La méthode actuelle reste la méthode par défaut.
+
+
 ## 13.5
 Corrections issues d'une double relecture (ingénieur tuyauterie et ingénieur développeur) :
 - Saisies : les espaces et séparateurs de milliers sont acceptés (« 1 500 » ou « 1.500,50 » donnent 1500 et 1500,5 au lieu de 1) ; les valeurs négatives sont refusées (retour à la valeur par défaut) ; radiographie plafonnée à 100 % ; heures par jour entre 0,5 et 24 ; équipes entre 1 et 50 ; nombres de personnes arrondis à l'entier.
