@@ -1,5 +1,62 @@
 # Journal des modifications
 
+## 13.16
+Boîtes de dialogue de confirmation de style Windows (barre de titre, icône, boutons Oui / Non, Entrée et Échap) à la place des anciennes fenêtres.
+- Nouvelles confirmations avant : ajouter une pièce à la liste, mettre à jour une ligne, importer (ajouter ou remplacer la liste).
+- Suppressions (ligne, liste entière, soudure, soudeur, qualification, page d'archive, corbeille) : même boîte, bouton « Non » par défaut.
+
+## 13.15
+Contrôle des brides avec les tableaux ASME B16.5-2025 fournis (tableaux 7, 8, 11, 15, 16, 17, 18 et leurs versions US) : classes 150, 300, 600 et 900.
+- Conformes : Ø extérieur, cercle de boulons, nombre de goujons, épaisseur de bride et diamètre de moyeu X pour les 4 classes ; longueur Y de la classe 150 (+ 2 mm de ressaut) et de la classe 300 (+ 1,5 mm).
+- Corrigé, classe 900 : diamètre des goujons de 12", 14", 16" et 18" (1 3/8, 1 1/2, 1 5/8, 1 7/8 po au lieu de 1 1/2, 1 5/8, 1 7/8, 2) ; longueurs de goujon de 3" à 24" (l'ancienne valeur était 20 à 25 % trop longue, donc le poids de boulonnerie était surestimé) ; longueur Y de 3", 4", 5", 16", 18" et 20".
+- Corrigé, classe 600 : longueur Y de 1/2" à 3" et de 12" ; longueur de goujon 20" (285 mm).
+- Longueurs de goujon des classes 150 et 600 prises directement dans les tableaux (écarts de 10 mm sur 3/4", 1", 1 1/4", 2", 2 1/2" et 8" pour la classe 150). Classe 300 : formule inchangée (tableau 9 non fourni).
+- Restent à vérifier : bride 1500 5" (cercle de boulons) et classe 2500 (tableaux 13 et 14 non fournis).
+
+## 13.14
+Contrôle complet du dernier fichier Trouvay & Cauvin (« Complet B16.11 ») et ajout de ce qui manquait.
+- Ajouté : classe 2500 pour les brides (collerette, pleine) et la boulonnerie, de 1/2" à 12" (ASME B16.5 : Ø extérieur, cercle de boulons, épaisseur, goujons, masses). Au-delà de 12", la norme n'existe pas : valeurs de la classe 1500 reprises avec avertissement. Longueur de bride et moyeu de la classe 2500 : estimés, à vérifier.
+- Contrôlé, conforme : brides 900 et 1500 (Ø, cercle de boulons, nombre et diamètre de goujons) sauf 1500 5" (cercle de boulons 292,1 mm dans le fichier, 279,4 mm dans l'application : à vérifier dans B16.5).
+- Hors normes ou non retenus dans le fichier : coude 45° « B » (incohérent avec R·tan 22,5°) ; raccords forgés B16.11 : classes 6000 et 9000 jusqu'à 4" (la norme s'arrête à 2") et cote du coude 45° supérieure à celle du 90° ; masses de coudes, tés et fonds BW de plus de 10" nettement trop lourdes (coude 24" : 455 kg contre 202 kg) ; brides 300/600 de 38" à 48" (séries B16.47 A et B mélangées).
+- Non intégré : tailles 3 1/2" et 22" (insérer une taille décalerait les indices des projets enregistrés), vannes classe 2500.
+
+## 13.13
+Poids de vannes : le dernier fichier Trouvay & Cauvin donne les poids des vannes à brides RF (opercule, soupape, clapet, boisseau sphérique) de 1/2" à 48", classes 150 à 1500.
+- Boisseau sphérique : toujours les valeurs du fichier (ex. 1/2" cl.150 : 1,4 kg ; 6" : 56 kg ; 12" : 255 kg). Elles remplacent les valeurs précédentes de Pipedata (6" cl.150 : 227 kg, nettement plus lourd) : à confirmer avec la fiche du fabricant.
+- Opercule, soupape, clapet : le fichier remplace les estimations ; les points déjà vérifiés (Pipedata) sont conservés.
+- L'avertissement « poids de vanne estimé » disparaît quand la valeur vient du fichier. Classe 800 et papillon : inchangés.
+
+## 13.12
+Piquages (olets) sur lignes > 24" : la liste « Grand diamètre (ligne) » ne propose plus que les lignes dont le diamètre est au moins le double du piquage (ex. piquage 24" : lignes 24" ou 48"). Une combinaison existante hors règle (ex. 24" sur ligne 38") reste affichée avec un avertissement « non standard, à vérifier ». Règle estimée.
+
+## 13.11
+Réductions et tés réduits au-delà de 24" : l'application proposait toutes les combinaisons (ex. 48" × 2"). Seules les combinaisons plausibles sont maintenant proposées : réduction de 2 à 10" sous le grand diamètre (min. 16"), té réduit jusqu'à la moitié du diamètre. Règle estimée, « à vérifier » dans B16.9 / MSS SP-48 ; les tailles hors liste restent signalées comme non prévues par la norme.
+
+## 13.10
+Diamètres supérieurs à 24" : l'application couvre maintenant 1/2" à 48" (12 nouvelles tailles : 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46, 48"). Les projets enregistrés restent valides (les nouvelles tailles sont ajoutées à la fin de la liste).
+- Tubes : épaisseurs ASME B36.10M (STD 9,53 mm, XS 12,7 mm, SCH 10/20/30/40 selon la taille). Contrôle : tube 36" STD = 212,65 kg/m.
+- Brides classes 150, 300 et 600 : Ø extérieur, cercle de boulons, épaisseur, nombre et diamètre de goujons, masses WN et pleines (fichier Trouvay & Cauvin, B16.47).
+- Tés (cote C) et fonds (cote E) du fichier ; coudes, tés et fonds calculés par la géométrie.
+- Estimé et signalé « à vérifier » : longueur de réduction H, ressaut, moyeu et longueur de bride, face à face des vannes (extrapolation), poids des vannes.
+- Avertissements affichés : classes 900/1500 au-delà de 24" (pas de données, valeurs de la classe 600 reprises) ; brides 300/600 de 38" à 48" (séries B16.47 A et B mélangées dans la source).
+- Non disponibles au-delà de 24" : piquages forgés (olets), raccords forgés.
+
+## 13.9
+Recoupement avec le fichier « Piping Slide Chart Trouvay & Cauvin » (épaisseurs, brides, goujons, raccords) :
+- 240 épaisseurs de tube comparées : aucune différence. Ajout du SCH 140 pour 4" (13,49 mm) et 6" (15,88 mm).
+- Brides : écarts de ±1 mm seulement (arrondis des valeurs en .5), aucune correction.
+- Correction : goujons classe 600, bride 12" : diamètre 1 1/4" (et non 1 3/8"), conforme à ASME B16.5.
+- Correction : coude 90° grand rayon 3/4" : A = 29 mm (R = 1,5 × 19,05) au lieu de 38 mm ; seul le 1/2" garde R = 38 mm (la note de la v11.7 était inexacte pour le 3/4").
+- Non repris : colonne « 45° B » du fichier (incohérente avec la géométrie R·tan 22,5°) ; tailles 26"–48" (hors plage de l'application) ; valeurs 300/600# des 38"–48" douteuses (mélange B16.47 séries A/B).
+
+## 13.8
+Corrections issues d'une relecture externe (vérifiées une par une dans le code) :
+- Lecture des nombres dans toute l'application (fonction num) : « 1 500 », « 1.500,50 » et espaces insécables sont maintenant lus correctement partout (jusqu'ici seuls les champs de la main d'œuvre et des consommables le faisaient).
+- Pied de page : le texte du fichier indiquait encore « Version 8.2 » (remplacé à l'affichage seulement) ; il indique maintenant 13.8 dans le fichier.
+- Calcul des réductions swage nipple : le schedule de la pièce est toujours restauré, même en cas d'erreur pendant le calcul (try/finally).
+- Mentions de Pipedata : conservées pour les vannes, les réductions et les raccords hors catalogue ROKE (sources réelles de ces valeurs).
+
+
 ## 13.7
 Onglet Information et notes de sources, mis à jour (FR et EN) :
 - Ajout du « Poids total (métal + contenu + isolation) » dans le résultat d'une pièce (il n'apparaissait que séparément).
