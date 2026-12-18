@@ -1,5 +1,8 @@
 # Journal des modifications
 
+## 13.19
+- Fichiers du moteur de lecture placés à la racine (plus de dossier `vendor/`) pour pouvoir les ajouter un par un depuis un téléphone. Fichiers à ajouter au dépôt : tesseract.min.js, worker.min.js, tesseract-core-lstm.wasm.js, tesseract-core-simd-lstm.wasm.js, eng.traineddata.txt, pdf.min.mjs, pdf.worker.min.mjs, MOTEUR-LECTURE-LISEZ-MOI.txt.
+
 ## 13.18
 - Scanner : le moteur de lecture (Tesseract.js + données anglaises) et la lecture des PDF (PDF.js) sont maintenant livrés avec l'application dans le dossier `vendor/` : plus besoin d'Internet pour scanner. Si un fichier manque, retour automatique au téléchargement depuis Internet.
 - Les données de langue sont la version « fast » (plus légère) : lecture un peu moins précise que l'ancienne version « best » sur les scans de mauvaise qualité.
