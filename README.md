@@ -1,31 +1,19 @@
-# Métré Charpente
+# Métré Tuyauterie
 
-Application web monofichier (HTML/JS, hors ligne, installable) pour calculer le **poids** et la **surface de peinture** de la charpente métallique et des supports de tuyauterie, regroupés **par repère**.
+Application web pour créer les spools d'un isométrique : on choisit l'ISO (et la page), une pièce de sa liste de matériel, la quantité (ou la longueur d'un tube) et le numéro du spool. Elle fonctionne dans le navigateur, sans serveur ; les données restent sur l'appareil.
 
-Version 2.6 · Kamel Nasralli
+**Créé par Kamel Nasralli** · Version 13.21 · Licence MIT
 
-## Fonctions
+## Fonctionnalités
 
-- Profilés laminés : IPE, HEA, HEB, HEM, IPN, UPN, cornières égales et inégales, tubes carrés/rectangulaires/ronds, plats, ronds, tôles, caillebotis, profil libre.
-- Supports de tuyauterie : étriers, colliers, patins (modèles indicatifs).
-- Supports : nomenclature modifiable (modifier, supprimer, ajouter).
-- Supports : 4 modèles paramétriques avec dessin coté, repères et nomenclature.
-- Croquis d ensemble des pièces cochées (face, côté, dessus).
-- Liste : impression PDF et export Excel (.xlsx).
-- Scanner : PDF ou photo d une liste de matériel (OCR) ou texte collé, vérification avant import.
-- Croquis coté de la pièce en cours (section ou vue), en direct.
-- Onglets Créer / Liste / Rapport / Peinture / Information ; rapport par repère.
-- Système de peinture (ESF, solides, pertes) et galvanisation (zinc).
-- Import/export JSON et CSV, FR/EN, thème clair/sombre, sauvegarde locale.
+- **Créer spools** (onglet d'ouverture) : description en liste déroulante, quantité, n° de spool ; tubes répartis sur plusieurs spools (longueur découpée) avec leurs deux extrémités et la longueur de coupe ; joints à souder réglables par pièce (auto, 0 à 4) ; affectation de plusieurs pièces à la fois ; récapitulatif par spool (pièces, joints, pouces, kg).
+- **Assemblage, Information, Rapport par spool** : liste de matériel, poids, surface de peinture, totaux par ISO et par spool.
+- **Soudure, Soudure atelier (SW) et chantier (FW)** : joints et pouces à souder calculés sur la liste de matériel, une soudure par joint, filtre ISO + page.
+- **Scanner d'isométriques** : lecture du cartouche et du tableau de liste de matériel uniquement ; joints calculés par les règles.
+- Export CSV / Excel / .json.
 
-## Utilisation
+Les données de cette application sont séparées de celles de « Poids tuyauterie + scan » : on peut utiliser les deux sur le même site. Pour passer un projet de l'une à l'autre, utiliser la sauvegarde .json.
 
-Ouvrir `index.html` dans un navigateur, ou publier le dossier avec **GitHub Pages** (Settings → Pages → branche `main`, dossier `/root`) ; l'application s'installe ensuite sur l'écran d'accueil et fonctionne hors connexion.
+## Installation
 
-## Remarque
-
-Les valeurs (masses linéiques, surfaces) sont **indicatives** : profils calculés géométriquement ou issus de catalogues ; UPN/IPN et les modèles de supports sont « à vérifier » avant usage contractuel.
-
-## Licence
-
-MIT — voir `LICENSE`.
+Déposer tout le contenu du dossier à la racine du dépôt GitHub Pages (index.html, manifest.webmanifest, sw.js, icônes).

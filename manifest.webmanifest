@@ -1,19 +1,43 @@
 {
-  "id": "./index.html",
-  "name": "Métré Charpente",
-  "short_name": "Charpente",
-  "description": "Poids et surface de peinture de charpente métallique et de supports de tuyauterie, par repère.",
+  "name": "Métré Tuyauterie",
+  "short_name": "Métré",
+  "description": "Création des spools d'un isométrique : pièces, tubes coupés, joints à souder, pouces et poids.",
   "lang": "fr",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#edf0f2",
-  "theme_color": "#c2570c",
-  "categories": ["productivity", "utilities"],
+  "orientation": "any",
+  "background_color": "#edf1f3",
+  "theme_color": "#5b21b6",
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
-    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
-    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "id": "./?app=poids-tuyauterie-2",
+  "categories": [
+    "utilities",
+    "productivity"
   ]
 }
