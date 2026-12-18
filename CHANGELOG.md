@@ -1,5 +1,12 @@
 # Journal des modifications
 
+## 13.18
+- Scanner : le moteur de lecture (Tesseract.js + données anglaises) et la lecture des PDF (PDF.js) sont maintenant livrés avec l'application dans le dossier `vendor/` : plus besoin d'Internet pour scanner. Si un fichier manque, retour automatique au téléchargement depuis Internet.
+- Les données de langue sont la version « fast » (plus légère) : lecture un peu moins précise que l'ancienne version « best » sur les scans de mauvaise qualité.
+
+## 13.17
+- Scanner : le bouton « Ajouter … ligne(s) + … soudure(s) au projet » demande d'abord confirmation par une boîte de dialogue Windows (Oui / Non), avec le décompte affiché sur le bouton.
+
 ## 13.16
 Boîtes de dialogue de confirmation de style Windows (barre de titre, icône, boutons Oui / Non, Entrée et Échap) à la place des anciennes fenêtres.
 - Nouvelles confirmations avant : ajouter une pièce à la liste, mettre à jour une ligne, importer (ajouter ou remplacer la liste).
