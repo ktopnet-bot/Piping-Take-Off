@@ -1,5 +1,8 @@
 # Journal des modifications
 
+## 13.22
+- Scanner : le gros bouton « Ajouter … au projet » est supprimé. À la fermeture du scanner (✕), une boîte de dialogue Windows (Oui / Non / Annuler) demande s'il faut ajouter (ou mettre à jour) les éléments lus avant de fermer. Oui = ajoute puis ferme ; Non = ferme sans ajouter ; Annuler = reste dans le scanner. S'il n'y a rien à ajouter, le scanner se ferme directement.
+
 ## 13.21
 - Scanner : retour à la lecture en ligne (moteur chargé depuis Internet à la première utilisation, comme en v13.17). Le moteur embarqué (v13.18 à 13.20) est retiré ; les fichiers `tesseract*.js`, `worker.min.js`, `pdf*.mjs`, `eng.traineddata.txt` et `MOTEUR-LECTURE-LISEZ-MOI.txt` ne sont plus utilisés et peuvent être supprimés du dépôt.
 
