@@ -407,7 +407,7 @@ details.cq{margin:10px 0;border:1px solid var(--line);border-radius:12px;padding
 .wlc{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:12px;background:var(--panel2);padding:8px 10px;flex-wrap:wrap}.wlc.on{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--panel2))}
 .wln{font-family:var(--f-display);font-size:20px;min-width:52px;color:var(--tube)}.wld{display:flex;align-items:center;gap:3px;font-size:13px;color:var(--muted)}.wld input{width:58px}
 .wlk{display:flex;align-items:center;gap:5px;font-size:14px;margin-left:auto}.wlx{border:0;background:none;color:var(--warn);font-size:22px;line-height:1;cursor:pointer;padding:0 4px}
-.wlbtn{margin:4px 0 8px}.wladd{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}.wlform{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;align-items:end;margin-top:8px}
+.cnc{border:1px solid var(--line);border-radius:12px;background:var(--panel2);padding:8px 10px;margin:6px 0}.cnc.st-ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--panel2))}.cnc.st-rej{border-color:var(--warn);background:var(--warn-bg)}.cnc.st-rep{border-color:#c98a00;background:color-mix(in srgb,#ffc000 14%,var(--panel2))}.cnh{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}.cnh select{width:auto;padding:4px 6px;min-height:0;margin-left:auto}.cng{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:6px 8px}.cng .f{margin:0}.wlbtn{margin:4px 0 8px}.wladd{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}.wlform{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;align-items:end;margin-top:8px}
 .scadd{margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--muted)}.scpv{margin-top:8px}.scpv>summary{cursor:pointer;font-size:13px}.scpvw{overflow:auto;max-height:70vh;border:1px solid var(--line);border-radius:8px;margin-top:6px}.scpvw img{display:block;width:170%;max-width:none}
 .scsc.man{padding-top:30px}.scpvi{position:relative;display:block;width:170%;line-height:0}.scpvw .scpvi img{width:100%!important;display:block}.scpvi.add{cursor:crosshair}.scpvi img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}.scpvi.mov{cursor:crosshair}.scpvi.mov img{pointer-events:none}.scpvi.mov .scmk{cursor:move;touch-action:none;width:30px;min-width:30px;height:30px;border-radius:50%;border:2px solid #2563eb;background:rgba(37,99,235,.06);color:transparent;padding:0;z-index:2}.scpvi.mov .scmk::before{content:attr(data-n);position:absolute;left:100%;bottom:100%;margin:0 0 -3px 1px;font:700 12px/14px system-ui,sans-serif;color:#e11d48;background:rgba(255,255,255,.92);padding:0 3px;border-radius:4px;text-decoration:none}.scpvi.mov .scmk::after{content:"";position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:#e11d48}.scpvi.mov .scmk.sel{border:3px solid #e11d48;background:rgba(225,29,72,.14);z-index:3}.scpad{position:fixed;right:10px;bottom:84px;z-index:60;background:rgba(255,255,255,.94);border:1px solid #cbd5e1;border-radius:14px;box-shadow:0 6px 22px rgba(0,0,0,.28);padding:6px;display:grid;grid-template-columns:repeat(3,46px);grid-template-rows:repeat(3,46px);gap:4px;line-height:1}.scpad.dis{opacity:.55}.scpad button{font-size:22px;border:1px solid #94a3b8;border-radius:10px;background:#f1f5f9;color:#0f172a;touch-action:none;padding:0;cursor:pointer}.scpad .scpn{display:flex;align-items:center;justify-content:center;font:700 15px system-ui,sans-serif;color:#e11d48}.scmk{position:absolute;transform:translate(-50%,-50%);min-width:20px;height:20px;border-radius:10px;border:2px solid #e11d48;background:rgba(255,255,255,.85);color:#e11d48;font:700 11px/16px system-ui,sans-serif;text-align:center;cursor:pointer;padding:0 3px;box-sizing:border-box}.scmk.au{border-style:dashed}.scmk.miss,.scpvi.mov .scmk.miss{border-color:#f59e0b;background:rgba(255,237,213,.9)}.scmk.miss{color:#b45309}.scmk.off{opacity:.35;text-decoration:line-through}.btn.on{outline:2px solid var(--accent,#e11d48)}
 .qkv{margin-left:auto;display:inline-flex;gap:6px}.qkiso{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:baseline;margin:14px 0 4px;padding:6px 10px;background:var(--panel2);border:1px solid var(--line);border-radius:10px}
@@ -448,7 +448,7 @@ details.cq{margin:10px 0;border:1px solid var(--line);border-radius:12px;padding
   <header class="title-block">
     <div class="hl"><h1>Métré Tuyauterie</h1><div class="hbtns"><button type="button" id="lang" aria-label="Langue / Language" title="Français / English"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.7 3.9 5.7 3.9 9s-1.3 6.3-3.9 9c-2.6-2.7-3.9-5.7-3.9-9S9.4 5.7 12 3z"/></svg><span id="langlbl">FR</span></button><button type="button" id="themebtn" aria-label="Thème clair ou sombre" title="Thème clair / sombre"></button><button type="button" id="cmdbtn" aria-label="Commande" title="Commande en langage courant (IA)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg></button><button type="button" id="scanbtn" aria-label="Scanner un isométrique" title="Scanner un isométrique (PDF / photo)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><path d="M7 12h10"/></svg></button><button type="button" id="helpbtn" aria-label="Aide" title="Aide">?</button></div></div>
     <div class="hio" aria-label="Import / Export"><label for="file" role="button" tabindex="0" title="Importer un fichier (Excel, CSV, JSON)">Importer</label><button type="button" data-act="xlsx" title="Récap Excel (.xlsx)">Excel</button><button type="button" data-act="xlsxopen" title="Ouvrir le Tableau de Bord Excel">Ouvrir Excel</button><button type="button" data-act="csv" title="Exporter CSV">CSV</button><button type="button" data-act="json" title="Sauvegarde .json">JSON</button></div>
-    <div class="ref"><span class="rd">Préfabrication et métré de tuyauterie industrielle</span><span class="rv">v13.22 · Kamel Nasralli</span></div>
+    <div class="ref"><span class="rd">Préfabrication et métré de tuyauterie industrielle</span><span class="rv">v13.23 · Kamel Nasralli</span></div>
   </header>
   <div id="projbar"></div>
   <nav class="tabs" role="tablist" id="tabs"></nav>
@@ -457,7 +457,7 @@ details.cq{margin:10px 0;border:1px solid var(--line);border-radius:12px;padding
 
   <main id="view"></main>
 
-  <p class="foot">Tubes : formule 0,02466 · e · (Øe − e) avec les épaisseurs ASME B36.10M / B36.19M (recoupées avec B16.25-2022), exacte. Coudes, tés et fonds : longueurs ASME B16.9 multipliées par le poids du tube, à ±5 % ; coudes grand rayon : rayon 1,5 × NPS (1 po minimum). Réductions : coque conique calée sur Pipedata (24×16 = 72,00 kg, 10×4 = 10,70 kg), à ±5 %, tailles limitées aux combinaisons ASME B16.9. Brides : poids du catalogue Atlas Steels (classes 150 à 1500 ; à collerette, à emboîter/SO, pleines) et longueurs ASME B16.5-2025 (classe 150) ; autres valeurs indicatives. Vannes : valeurs indicatives de catalogue, à confirmer. Un poids unitaire ou une surface imposés remplacent toujours le calcul. Surface de peinture : surface extérieure du tube et des raccords ; brides, fonds et vannes sont estimés à ±20 %. Raccords forgés B16.11 (1/2 à 4 po) et piquages : poids du catalogue ROKE quand la taille et la classe y figurent, sinon estimés d'après les dimensions normalisées et calés sur Pipedata (±10 %). Boulonnerie : longueurs standard ASME B16.5. Main d'œuvre, consommables et argon : méthodes d'estimation dont les productivités sont des hypothèses modifiables (voir l'aide, § 8 bis) à remplacer par vos ratios.<br><b>Créé par Kamel Nasralli</b> · Version 13.22 · Format de fichier 6 · Licence MIT</p>
+  <p class="foot">Tubes : formule 0,02466 · e · (Øe − e) avec les épaisseurs ASME B36.10M / B36.19M (recoupées avec B16.25-2022), exacte. Coudes, tés et fonds : longueurs ASME B16.9 multipliées par le poids du tube, à ±5 % ; coudes grand rayon : rayon 1,5 × NPS (1 po minimum). Réductions : coque conique calée sur Pipedata (24×16 = 72,00 kg, 10×4 = 10,70 kg), à ±5 %, tailles limitées aux combinaisons ASME B16.9. Brides : poids du catalogue Atlas Steels (classes 150 à 1500 ; à collerette, à emboîter/SO, pleines) et longueurs ASME B16.5-2025 (classe 150) ; autres valeurs indicatives. Vannes : valeurs indicatives de catalogue, à confirmer. Un poids unitaire ou une surface imposés remplacent toujours le calcul. Surface de peinture : surface extérieure du tube et des raccords ; brides, fonds et vannes sont estimés à ±20 %. Raccords forgés B16.11 (1/2 à 4 po) et piquages : poids du catalogue ROKE quand la taille et la classe y figurent, sinon estimés d'après les dimensions normalisées et calés sur Pipedata (±10 %). Boulonnerie : longueurs standard ASME B16.5. Main d'œuvre, consommables et argon : méthodes d'estimation dont les productivités sont des hypothèses modifiables (voir l'aide, § 8 bis) à remplacer par vos ratios.<br><b>Créé par Kamel Nasralli</b> · Version 13.23 · Format de fichier 6 · Licence MIT</p>
 </div>
 <div id="scan" role="dialog" aria-modal="true" aria-labelledby="scantt"></div>
 <div id="help" role="dialog" aria-modal="true" aria-labelledby="helptt"></div>
@@ -834,7 +834,7 @@ function endFields(o,a){
 
 /* ---------- État ---------- */
 var KEY='spl.poids.v2'; /* ancien stockage à un seul projet, lu une fois pour la migration */
-var APP_VERSION='13.22',FILE_VERSION=6,AUTHOR='Kamel Nasralli',APP_NAME='Calcul Poids Tuyauterie';
+var APP_VERSION='13.23',FILE_VERSION=6,AUTHOR='Kamel Nasralli',APP_NAME='Calcul Poids Tuyauterie';
 (function(){var f=document.querySelector('.foot');if(f)f.innerHTML=f.innerHTML.replace(/· Version [0-9.]+ ·/,'· Version '+APP_VERSION+' ·');})();
 var S={tab:'cr',mat:7850,matK:'cs',rho:1000,fluK:'eau',insOn:false,insT:50,insRho:100,items:[],seed:true,edit:null,open:true,imp:null,last:null};
 var D=blank();
@@ -1161,9 +1161,9 @@ function npsOpts(val,max){var h='';NPS.forEach(function(n,i){if(max!==undefined&
 function schOpts(ix,val){return SCHS.filter(function(s){return avail(ix,s.k);}).map(function(s){return '<option value="'+s.k+'"'+(s.k===val?' selected':'')+'>'+s.l+'</option>';}).join('');}
 
 /* v12.2 : les trois vues de soudure sont regroupées sous un seul onglet « Soudure » avec une barre de sous-vues */
-var WGRP=['soud','sws','fws','wq','wpq'];
+var WGRP=['soud','sws','fws','cn','wq','wpq'];
 var MGRP=['paint','csm','mo'];
-function weldSub(){var v=$('view');if(!v)return;var L;if(WGRP.indexOf(S.tab)>=0)L=[['soud',scT('Totaux','Totals')],['sws',scT('Atelier (SW)','Shop (SW)')],['fws',scT('Chantier (FW)','Field (FW)')],['wq','WPS / PQR'],['wpq',scT('Soudeurs (WPQ)','Welders (WPQ)')]];else if(MGRP.indexOf(S.tab)>=0)L=[['paint',scT('Peinture','Painting')],['csm',scT('Consommables','Consumables')],['mo',scT('Main d\'œuvre','Labour')]];else return;
+function weldSub(){var v=$('view');if(!v)return;var L;if(WGRP.indexOf(S.tab)>=0)L=[['soud',scT('Totaux','Totals')],['sws',scT('Atelier (SW)','Shop (SW)')],['fws',scT('Chantier (FW)','Field (FW)')],['cn',scT('Carnet','Logbook')],['wq','WPS / PQR'],['wpq',scT('Soudeurs (WPQ)','Welders (WPQ)')]];else if(MGRP.indexOf(S.tab)>=0)L=[['paint',scT('Peinture','Painting')],['csm',scT('Consommables','Consumables')],['mo',scT('Main d\'œuvre','Labour')]];else return;
   v.insertAdjacentHTML('afterbegin','<div class="wsub" role="tablist">'+L.map(function(x){return '<button type="button" role="tab" data-tab="'+x[0]+'" aria-selected="'+(S.tab===x[0])+'">'+x[1]+'</button>';}).join('')+'</div>');}
 function renderTabs(){
   var t=[['cr','Créer spools'],['liste','Liste'],['fiche','Information'],['spool','Rapport par page/Spool'],['soud','Soudure'],['paint','Matériaux'],['arch','Scanner (archives)']];
@@ -2940,10 +2940,10 @@ function wqPdfHead(d,r,pg){
   var co=r.co||(curProj()?curProj().name:''),prj=r.prj||(curProj()?curProj().name:'');
   /* pied de page */
   d.ln(32,822,563,822,0.5,null,WQ_LINE);d.tx(r.t+' '+(r.no||'')+(r.t==='WPQ'?'':'  ·  Rev. '+(r.rev||''))+'  ·  '+co,32,833,7,false,'l',WQ_MUTE);d.tx('Page '+pg+' / @@N@@',563,833,7,true,'r',WQ_MUTE);
-  if(pg>1){d.rc(0,0,595,26,WQ_TEAL,0);wqPdfLogo(d,44,13,8);d.tx(co,58,16,8.5,true,'l',1);d.tx(r.t+' '+(r.no||'')+'  ·  Rev. '+(r.rev||''),563,16,8.5,true,'r',1);return 40;}
+  if(pg>1){d.rc(0,0,595,26,WQ_TEAL,0);wqPdfLogo(d,44,13,8);d.tx(co,58,16,8.5,true,'l',1);d.tx(r.sub?r.t:(r.t+' '+(r.no||'')+'  ·  Rev. '+(r.rev||'')),563,16,8.5,true,'r',1);return 40;}
   d.rc(0,0,595,62,WQ_TEAL,0);wqPdfLogo(d,50,31,15);
-  d.tx(pdfWrap(co,300,11,true)[0]||'',74,29,11,true,'l',1);d.tx(r.t==='PQR'?'Procedure Qualification Record':(r.t==='WPQ'?'Welder Performance Qualification':'Welding Procedure Specification'),74,43,8.5,false,'l',[0.78,0.9,0.93]);
-  d.tx(r.t,563,36,24,true,'r',1);d.tx((r.t==='WPQ'?'ID ':'N° ')+(r.no||'')+(r.t==='WPQ'?'':'   ·   Rev. '+(r.rev||'')),563,52,8.5,true,'r',[0.78,0.9,0.93]);
+  d.tx(pdfWrap(co,300,11,true)[0]||'',74,29,11,true,'l',1);d.tx(r.t==='PQR'?'Procedure Qualification Record':(r.t==='WPQ'?'Welder Performance Qualification':(r.sub||'Welding Procedure Specification')),74,43,8.5,false,'l',[0.78,0.9,0.93]);
+  d.tx(r.t,563,36,24,true,'r',1);d.tx(r.sub?(r.idl||''):((r.t==='WPQ'?'ID ':'N° ')+(r.no||'')+(r.t==='WPQ'?'':'   ·   Rev. '+(r.rev||''))),563,52,8.5,true,'r',[0.78,0.9,0.93]);
   d.tx(pdfWrap(r.ttl||(r.t==='PQR'?'PROCEDURE QUALIFICATION RECORD':'WELDING PROCEDURE SPECIFICATION'),531,14,true)[0],32,86,14,true,'l',WQ_INK);
   if(prj)d.tx(pdfWrap(prj,531,8.5,false)[0],32,99,8.5,false,'l',WQ_MUTE);
   return 110;
@@ -3171,9 +3171,81 @@ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.c
   if(a==='delpass'){r.passes.splice(+b.dataset.j,1);save();renderWq();return;}
   if(a==='del'){askConfirm(scT('Voulez-vous supprimer ','Delete ')+r.t+' '+(r.no||'')+' ?','',function(){S.wq=S.wq.filter(function(x){return x!==r;});save();renderWq();});}});
 function isoInd(){[].forEach.call(document.querySelectorAll('input[data-ind]'),function(x){x.indeterminate=true;});}
+/* ---------- Carnet des soudures (registre : une ligne par soudure) ---------- */
+var CN_ST=[['','À contrôler','To inspect'],['ok','Accepté','Accepted'],['rej','Rejeté','Rejected'],['rep','Réparation','Repair']];
+var CN_ND=['','RT','UT','MT','PT'];
+function cnAll(){wlMaterialize();wlReconcile();wlKinds();wlPullAll();return (S.wl||[]).slice().sort(function(a,b){return isoCmpG(a.iso,b.iso)||(a.k===b.k?a.n-b.n:(a.k==='SW'?-1:1));});}
+function cnWd(x){var r=x.wd?wpqRec(x.wd):null;return r?(r.name||r.no||''):'';}
+function cnStL(v){for(var i=0;i<CN_ST.length;i++)if(CN_ST[i][0]===(v||''))return scT(CN_ST[i][1],CN_ST[i][2]);return '';}
+function cnVtL(v){return v==='ok'?scT('Conforme','Pass'):v==='nok'?scT('Non conforme','Fail'):'';}
+function cnKpi(L){var n=L.length,d=0,a=0,r=0,p=0,v=0;L.forEach(function(x){if(x.done)d++;if(x.st==='ok')a++;else if(x.st==='rej')r++;else if(x.st==='rep')p++;if(x.vt)v++;});
+  var pc=n?a/n*100:0,wf=Math.max(0,n-a-r-p);
+  return '<div class="kpis"><div class="kpi main"><div class="kl">'+scT('Soudures acceptées','Welds accepted')+'</div><div class="kv2">'+a+' / '+n+'</div><div class="pb"><i style="width:'+pc.toFixed(1)+'%"></i></div><div class="ks">'+fmt(pc,0)+' %</div></div>'+
+   '<div class="kpi"><div class="kl">'+scT('Réalisées','Welded')+'</div><div class="kv2">'+d+'</div><div class="ks">'+scT('contrôle visuel saisi : ','visual check entered: ')+v+'</div></div>'+
+   '<div class="kpi"><div class="kl">'+scT('Rejets / réparations','Rejected / repairs')+'</div><div class="kv2">'+r+' / '+p+'</div><div class="ks">'+scT('à contrôler : ','to inspect: ')+wf+'</div></div></div>';}
+function cnSel(f,cur,opts){return '<select data-cn="'+f+'">'+opts.map(function(o){return '<option value="'+esc(o[0])+'"'+(o[0]===(cur||'')?' selected':'')+'>'+esc(o[1])+'</option>';}).join('')+'</select>';}
+function cnCard(x){
+  var wd=[['','—']].concat((S.wpq||[]).map(function(r){return [r.id,(r.name||'?')+(r.no?' ('+r.no+')':'')];}));
+  var fld=function(l,h){return '<label class="f">'+l+h+'</label>';};
+  var ti=function(f,ph,extra){return '<input data-cn="'+f+'" autocomplete="off" '+(ph?'placeholder="'+ph+'" ':'')+(extra||'')+'value="'+esc(x[f]||'')+'">';};
+  return '<div class="cnc'+(x.st?' st-'+x.st:'')+'" data-wid="'+esc(x.id)+'"><div class="cnh"><b class="wln">'+x.k+x.n+'</b><span class="scsub">'+esc(x.iso)+(x.dia?' · Ø '+esc(x.dia)+' '+scT('po','in'):'')+(x.sp?' · Spool '+esc(x.sp):'')+'</span>'+
+   '<label class="wld"><input type="checkbox" data-cn="done"'+(x.done?' checked':'')+'> '+scT('Réalisée','Welded')+'</label>'+cnSel('st',x.st,CN_ST.map(function(o){return [o[0],scT(o[1],o[2])];}))+'</div>'+
+   '<div class="cng">'+fld(scT('Matériau / nuance','Material / grade'),ti('mat'))+fld(scT('Épaisseur (mm)','Thickness (mm)'),ti('ep','','inputmode="decimal" '))+
+   fld('WPS',ti('wps','','list="cnwps" '))+fld(scT('Soudeur (WPQ)','Welder (WPQ)'),cnSel('wd',x.wd,wd))+fld(scT('Date de soudage','Welding date'),'<input type="date" data-cn="dt" value="'+esc(x.dt||'')+'">')+
+   fld(scT('Contrôle visuel','Visual check'),cnSel('vt',x.vt,[['',' — '],['ok',scT('Conforme','Pass')],['nok',scT('Non conforme','Fail')]]))+
+   fld(scT('Contrôle END','NDT'),cnSel('nd',x.nd,CN_ND.map(function(v){return [v,v||' — '];})))+fld(scT('END : % contrôlé','NDT: % tested'),ti('ndp','100','inputmode="decimal" '))+
+   fld(scT('N° rapport','Report no.'),ti('rp'))+fld(scT('Remarques','Remarks'),ti('rm'))+'</div></div>';}
+function renderCn0(){
+  var A=cnAll(),f=S.cnf||'all',allIso=[];A.forEach(function(x){if(allIso.indexOf(x.iso)<0)allIso.push(x.iso);});
+  allIso.sort(isoCmpG);var fx=isoFltFix(allIso,S.cnb||'',S.cnp||'');S.cnb=fx.b;S.cnp=fx.p;
+  var V=A.filter(function(x){return isoMatch(x.iso,fx.b,fx.p)&&(f==='all'||(f==='todo'?!x.st:x.st===f));}),g={};V.forEach(function(x){(g[x.iso]=g[x.iso]||[]).push(x);});
+  var h='<div class="panel"><h2>'+scT('Carnet des soudures','Weld logbook')+'</h2><p class="note" style="margin-top:0">'+scT('Registre : une fiche par soudure (WPS, soudeur, date, contrôle visuel, END, rapport, statut). Les soudures viennent des onglets Atelier / Chantier ou s\'ajoutent ci-dessous ; les soudeurs viennent de l\'onglet Soudeurs (WPQ).','Register: one card per weld (WPS, welder, date, visual check, NDT, report, status). Welds come from the Shop / Field tabs or can be added below; welders come from the Welders (WPQ) tab.')+'</p>';
+  h+='<div class="actions" style="margin:8px 0"><button type="button" class="btn primary" data-cna="pdf"'+(A.length?'':' disabled')+'>PDF</button> <button type="button" class="btn primary" data-cna="xlsx"'+(A.length?'':' disabled')+'>Excel (.xlsx)</button></div>';
+  h+='<div id="cnkpi">'+cnKpi(A)+'</div>';
+  h+='<div class="svbar">'+isoFltHTML(allIso,fx.b,fx.p,'data-cnf="iso"','data-cnf="page"')+'<div class="svf">'+[['all',scT('Toutes','All')],['todo',scT('À contrôler','To inspect')],['ok',scT('Acceptées','Accepted')],['rej',scT('Rejetées','Rejected')],['rep',scT('Réparations','Repairs')]].map(function(x){return '<button type="button" data-cna="flt" data-v="'+x[0]+'" aria-pressed="'+(f===x[0])+'">'+x[1]+'</button>';}).join('')+'</div></div>';
+  h+='<datalist id="cnwps">'+(S.wq||[]).filter(function(q){return q.t==='WPS'&&q.no;}).map(function(q){return '<option value="'+esc(q.no)+'">';}).join('')+'</datalist>';
+  var keys=Object.keys(g).sort(isoCmpG);
+  if(!keys.length)h+='<p class="note">'+scT('Aucune soudure à afficher. Ajoutez-en une ci-dessous ou scannez un isométrique.','No weld to show. Add one below or scan an isometric.')+'</p>';
+  keys.forEach(function(i){var all=A.filter(function(x){return x.iso===i;}),ac=all.filter(function(x){return x.st==='ok';}).length;
+    h+='<details class="wlg" open><summary><b>'+esc(i)+'</b><span class="scsub">'+ac+' / '+all.length+' '+scT('acceptée(s)','accepted')+'</span></summary>'+g[i].map(cnCard).join('')+'</details>';});
+  h+='<div class="wladd"><b>'+scT('Ajouter une soudure','Add a weld')+'</b><div class="wlform"><label class="f">ISO<input id="cnaIso" list="cnaList" value="'+esc(fx.b?(allIso.filter(function(i){return isoMatch(i,fx.b,fx.p);})[0]||''):(allIso[0]||''))+'" autocomplete="off"></label><datalist id="cnaList">'+allIso.map(function(i){return '<option value="'+esc(i)+'">';}).join('')+'</datalist>'+
+   '<label class="f">'+scT('Type','Type')+'<select id="cnaK"><option>SW</option><option>FW</option></select></label><label class="f">N°<input id="cnaN" inputmode="numeric" placeholder="1"></label><label class="f">Ø ('+scT('po','in')+')<input id="cnaD" inputmode="decimal" placeholder="2"></label><button type="button" class="btn primary" data-cna="add">'+scT('Ajouter','Add')+'</button></div></div></div>';
+  $('view').innerHTML=h;}
+function renderCn(){renderCn0();weldSub();}
+function cnRec(el){var c=el.closest&&el.closest('[data-wid]');if(!c)return null;return S.wl.filter(function(x){return x.id===c.dataset.wid;})[0]||null;}
+document.addEventListener('input',function(e){var t=e.target;if(S.tab!=='cn'||!t.dataset||!t.dataset.cn||t.tagName!=='INPUT'||t.type==='checkbox'||t.type==='date')return;var w=cnRec(t);if(!w)return;w[t.dataset.cn]=t.value;save();});
+document.addEventListener('change',function(e){var t=e.target;if(S.tab!=='cn'||!t.dataset)return;
+  if(t.dataset.cnf==='iso'){S.cnb=t.value;renderCn();return;}if(t.dataset.cnf==='page'){S.cnp=t.value;renderCn();return;}
+  if(!t.dataset.cn)return;var w=cnRec(t);if(!w)return;var f=t.dataset.cn;
+  if(f==='done'){w.done=t.checked?1:0;}else w[f]=t.value;
+  if(f==='dt'&&t.value&&!w.done)w.done=1;
+  save();if(f==='done'||f==='st'||f==='dt'){var y=window.pageYOffset;renderCn();window.scrollTo(0,y);}else{var k=$('cnkpi');if(k)k.innerHTML=cnKpi(cnAll());}});
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-cna]');if(!b||S.tab!=='cn')return;var a=b.dataset.cna;
+  if(a==='flt'){S.cnf=b.dataset.v;renderCn();return;}
+  if(a==='pdf'){cnPdf();return;}
+  if(a==='xlsx'){exportFile('Carnet-soudures'+(slug(curProj()?curProj().name:'')?'_'+slug(curProj().name):'')+'_'+stamp()+'.xlsx',new Blob([buildXlsx('cn')],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}),'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',false,true);return;}
+  if(a==='add'){var n=Math.round(+$('cnaN').value),k=$('cnaK').value,d=$('cnaD').value.trim().replace(',','.'),iso=String($('cnaIso').value||'').trim()||'Sans ISO';
+    if(!(n>0)){toast(scT('Saisissez le numéro de la soudure.','Enter the weld number.'));return;}
+    if(wlTaken(iso,n)){toast(scT('Ce numéro existe déjà dans cet isométrique (prochain libre : ','This number already exists in this isometric (next free: ')+wlNext(iso)+').');return;}
+    var w=wlAdd(k,iso,n,d);if(w){w.man=1;save();renderCn();toast(scT('Soudure ajoutée : ','Weld added: ')+k+n);}}});
+function cnRows(){return cnAll().map(function(x){return [x.iso,x.k+x.n,x.dia||'',x.sp||'',x.mat||'',x.ep||'',x.wps||'',cnWd(x),x.dt||'',x.done?'Oui':'Non',cnVtL(x.vt),x.nd||'',x.ndp||'',x.rp||'',cnStL(x.st)||'À contrôler',x.rm||''];});}
+function cnPdf(){
+  var A=cnAll();if(!A.length){toast(scT('Aucune soudure à imprimer.','No weld to print.'));return;}
+  try{var d=new PdfDoc(),pr=curProj()?curProj().name:'',h={t:'CARNET',no:'',co:pr,prj:pr,ttl:'WELD LOGBOOK',sub:'Weld logbook / Carnet des soudures',idl:stamp()},X=32,W=531,pg=1,y=wqPdfHead(d,h,pg);
+    var C=[['Weld',44,function(x){return x.k+x.n;}],['ISO',100,function(x){return x.iso;}],['Ø in',28,function(x){return x.dia;}],['WPS',50,function(x){return x.wps;}],['Welder',80,cnWd],['Date',46,function(x){return x.dt;}],['VT',30,function(x){return x.vt==='ok'?'OK':x.vt==='nok'?'NOK':'';}],['NDT',40,function(x){return (x.nd||'')+(x.nd&&x.ndp?' '+x.ndp+'%':'');}],['Report',50,function(x){return x.rp;}],['Status',63,function(x){return x.st==='ok'?'Accepted':x.st==='rej'?'Rejected':x.st==='rep'?'Repair':'To inspect';}]];
+    var ac=A.filter(function(x){return x.st==='ok';}).length,rj=A.filter(function(x){return x.st==='rej';}).length,rp=A.filter(function(x){return x.st==='rep';}).length;
+    d.tx(A.length+' welds · '+ac+' accepted · '+rj+' rejected · '+rp+' repair · '+A.filter(function(x){return x.done;}).length+' welded',X,y+8,8.5,true,'l',WQ_INK);y+=18;
+    function head(){d.rc(X,y,W,16,WQ_TEAL,0);var cx=X;C.forEach(function(c){d.tx(c[0],cx+3,y+11,6.8,true,'l',1);cx+=c[1];});y+=16;}
+    head();
+    A.forEach(function(x,i){if(y>800){d.add();pg++;y=wqPdfHead(d,h,pg);head();}
+      if(i%2===0)d.rc(X,y,W,15,WQ_ZEB,0);var cx=X;C.forEach(function(c){d.tx(pdfWrap(c[2](x)||'',c[1]-5,7.2,false)[0]||'',cx+3,y+10.5,7.2,c[0]==='Weld',  'l',WQ_INK);cx+=c[1];});y+=15;});
+    d.ln(X,y,X+W,y,0.6,null,WQ_LINE);
+    d.pages=d.pages.map(function(p){return p.map(function(z){return z.replace(/@@N@@/g,String(pg));});});
+    exportFile('Carnet-soudures'+(slug(pr)?'_'+slug(pr):'')+'_'+stamp()+'.pdf',d.build(),'application/pdf',false,true);}catch(e){toast(scT('Impression PDF impossible : ','PDF failed: ')+(e&&e.message||e));}
+}
 function render(){
   renderProjBar();renderTabs();renderSettings();$('settings').hidden=S.tab!=='fiche';
-  if(S.tab==='fiche')renderFiche();else if(S.tab==='liste')renderListe();else if(S.tab==='soud')renderSoud();else if(S.tab==='sws')renderWeld('SW');else if(S.tab==='fws')renderWeld('FW');else if(S.tab==='wq')renderWq();else if(S.tab==='wpq')renderWpq();else if(S.tab==='paint')renderPaint();else if(S.tab==='csm')renderCsm();else if(S.tab==='mo')renderMo();else if(S.tab==='arch')renderArch();else if(S.tab==='cr')renderCreate();else renderSpool();
+  if(S.tab==='fiche')renderFiche();else if(S.tab==='liste')renderListe();else if(S.tab==='soud')renderSoud();else if(S.tab==='sws')renderWeld('SW');else if(S.tab==='fws')renderWeld('FW');else if(S.tab==='wq')renderWq();else if(S.tab==='wpq')renderWpq();else if(S.tab==='cn')renderCn();else if(S.tab==='paint')renderPaint();else if(S.tab==='csm')renderCsm();else if(S.tab==='mo')renderMo();else if(S.tab==='arch')renderArch();else if(S.tab==='cr')renderCreate();else renderSpool();
 }
 
 /* ---------- Actions ---------- */
@@ -3457,7 +3529,7 @@ function pipeDias(items){
 }
 var TIH=['Code artc','Document N°','Rev iso','Soumission','Service','Pipe / class','SYS'];
 function TIV(iso){var o=S.ti[iso]||{},b=S.tb||{},ip=isoParts(iso);return TIK.map(function(k){return o[k]||ip[k]||b[k]||'';});}
-function buildXlsx(){
+function buildXlsx(only){
   var G=groupSpools(),I=isoTotals();
   var sheets=[
     {name:L2('Suivi des travaux'),xml:suiviXml()},
@@ -3478,6 +3550,8 @@ function buildXlsx(){
     sheets.push({name:L2(WK[k].fr),head:['Isométrique (ISO)','N° soudure','Type','Diamètre (po)','Réalisée','Spool'],widths:[28,12,10,14,12,10],numCols:[3],total:{label:'TOTAL',sumCols:[3]},
       rows:Lw.map(function(x){var v=num(String(x.dia||'').replace(',','.'));return [x.iso,k+x.n,k,isFinite(v)?v:0,x.done?L2('Oui'):L2('Non'),x.sp||'—'];})});
   });
+  if(S.wl&&S.wl.length)sheets.push({cn:1,name:L2('Carnet des soudures'),head:['Isométrique (ISO)','N° soudure','Diamètre (po)','Spool','Matériau','Épaisseur (mm)','WPS','Soudeur','Date de soudage','Réalisée','Contrôle visuel','END','END %','N° rapport','Statut','Remarques'],widths:[26,12,12,10,16,12,14,22,14,10,14,8,8,14,14,30],numCols:[],rows:cnRows()});
+  if(only)sheets=sheets.filter(function(z){return z.cn;});
   var ct='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>';
   var wb='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets>';
   var wr='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">';
