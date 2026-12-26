@@ -1,7 +1,7 @@
 # Journal des modifications
 
-## 13.23
-- Nouveau : **Carnet des soudures** (Soudure → onglet « Carnet »). Une fiche par soudure : matériau, épaisseur, WPS, soudeur (choisi dans la liste WPQ), date, contrôle visuel, END (RT/UT/MT/PT + %), n° de rapport, statut (À contrôler / Accepté / Rejeté / Réparation), remarques. Résumé d'avancement, filtres par ISO et par statut, ajout d'une soudure, export PDF et Excel. Les données sont enregistrées avec le projet (sauvegarde JSON incluse).
+## 13.24
+- Carnet des soudures refait en **tableau** (Soudure → « Carnet »), sur le modèle du Weld Log : une ligne par soudure (joint, ISO, spool, S/F, Ø, épaisseur, nuance, WPS, soudeur, date, coulée 1 et 2, VT, CND, % CND, n° rapport, résultat, remarques). Résumé (total, acceptées, en attente, réparation/rejet, taux de validation), recherche, filtres ISO/page/résultat, « Valider filtrés » avec boîte de dialogue, export PDF, Excel et CSV.
 
 ## 13.22
 - Scanner : le gros bouton « Ajouter … au projet » est supprimé. À la fermeture du scanner (✕), une boîte de dialogue Windows (Oui / Non / Annuler) demande s'il faut ajouter (ou mettre à jour) les éléments lus avant de fermer. Oui = ajoute puis ferme ; Non = ferme sans ajouter ; Annuler = reste dans le scanner. S'il n'y a rien à ajouter, le scanner se ferme directement.
