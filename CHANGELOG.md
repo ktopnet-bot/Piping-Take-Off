@@ -1,5 +1,16 @@
 # Journal des modifications
 
+## 13.26
+- Carnet des soudures : le **stamp du soudeur** se saisit librement (liste de suggestions tirée de l'onglet Soudeurs WPQ, mais non obligatoire).
+- Carnet : **épaisseur, schedule et nuance** repris automatiquement de la liste de matériel de l'ISO (même diamètre, de préférence le tube et le même spool). Valeurs affichées en italique grisé ; modifiables à la main.
+- Excel : **protection des feuilles par mot de passe supprimée** (cellules modifiables librement).
+
+## 13.25
+- Carnet des soudures, revue « ingénieur soudage / qualité » : **fiche détaillée** par soudure (✎) : type de joint, schedule, épaisseur, position, ajustage (fit-up), nuances côtés 1 et 2, P-No, coulées, WPS, procédé, soudeur, métal d'apport (classe, lot), préchauffage, température entre passes, PWHT, VT (date, inspecteur QC), END (type, %, date, rapport), cause de rejet, n° de réparation (R1/R2/R3), rapport de réexamen.
+- **Contrôle du dossier** (colonne Dossier) : WPS, soudeur, date et VT conforme obligatoires pour accepter (confirmation sinon) ; alertes : WPQ expirée à la date de soudage, WPS absente de la liste, épaisseur hors domaine de la WPS, rapport END manquant, cause de rejet manquante. « Valider filtrés » ne valide que les dossiers complets.
+- **Contrôle END requis par ISO** : catégorie de fluide et % modifiable (valeurs indicatives ASME B31.3, à vérifier avec le plan qualité), comparaison avec les RT/UT réalisés, alerte en cas de rejet (2 soudures supplémentaires).
+- PDF / Excel / CSV complétés (37 colonnes + feuille « END par ISO »).
+
 ## 13.24
 - Carnet des soudures refait en **tableau** (Soudure → « Carnet »), sur le modèle du Weld Log : une ligne par soudure (joint, ISO, spool, S/F, Ø, épaisseur, nuance, WPS, soudeur, date, coulée 1 et 2, VT, CND, % CND, n° rapport, résultat, remarques). Résumé (total, acceptées, en attente, réparation/rejet, taux de validation), recherche, filtres ISO/page/résultat, « Valider filtrés » avec boîte de dialogue, export PDF, Excel et CSV.
 
